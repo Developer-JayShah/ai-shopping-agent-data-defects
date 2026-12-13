@@ -1,0 +1,61 @@
+task_id,query_id,query,product_id,relevance_label,readiness_group,is_wireless,mentions_device
+T001,17434,blue parrot bluetooth headset,B0777N9JZ8,Exact,Low,True,False
+T002,12999,bang and olufsen earbuds,B01G491MSY,Exact,Low,True,False
+T003,8526,amazon choice wireless headphones,B01G8JO5F2,Exact,Low,True,False
+T004,49752,headphones for computer with microphone,B01MYYW3UA,Exact,Low,True,True
+T005,56039,jlab earbuds,B0783R1TQJ,Exact,Low,True,False
+T006,106810,unicorn headphones,B07GX7DVKF,Exact,Low,True,False
+T007,112165,wireless earphones,B07KR62YBD,Exact,Low,True,False
+T008,56040,jlab wireless earbuds,B07M5GFPQN,Substitute,Low,True,False
+T009,9977,apt x wireless earbuds,B07MPZB77S,Exact,Low,True,False
+T010,17584,bluetooth headphones ear plugs for work,B07N98QPKD,Exact,Low,True,False
+T011,94289,sleep earphone,B07QH17DGX,Exact,Low,True,False
+T012,36377,earbuds,B07QZPD3LY,Exact,Low,True,False
+T013,55638,jbl true wireless ear buds,B07RG8GW2R,Exact,Low,True,False
+T014,96113,sony earbuds without microphone,B07W7QTBB7,Exact,Low,True,False
+T015,685,1 bluetooth earphone with mic that will not fall out,B07XFMHQDP,Exact,Low,True,False
+T016,29028,cordless iphone earbuds,B07YBYN3P9,Exact,Low,True,True
+T017,110193,waterproof wireless earbuds,B089NP6N3S,Exact,Low,True,False
+T018,18194,boltune noise canceling headphones,B08C9F3LFS,Substitute,Low,True,False
+T019,105456,trucker bluetooth headset,B08PFL2MXB,Exact,Low,True,False
+T020,36383,earbuds not in ear,B08VRLZGMF,Exact,Low,True,False
+T021,70475,monoprice headphones,B007BTULVG,Exact,Medium,False,False
+T022,76880,overhead headphone wired,B00QHOCTG6,Exact,Medium,False,False
+T023,49782,headset with microphone for cell phone,B01KFLGL5Q,Exact,Medium,False,True
+T024,91717,sennheiser headphones,B01L1IIEKM,Exact,Medium,False,False
+T025,36385,earbuds samsung,B01LOQ3BW2,Exact,Medium,True,False
+T026,20487,bulk headphones,B01M0GB8CC,Exact,Medium,False,False
+T027,54164,iphone 6 plus earphones apple original,B06X16Z7DZ,Exact,Medium,False,True
+T028,14384,beats solo 3 wireless headphones,B077RY9GZD,Substitute,Medium,True,False
+T029,70990,motorola verve loop 2+ bluetooth stereo headset,B078MWP4FB,Exact,Medium,True,False
+T030,12999,bang and olufsen earbuds,B07FLYCMQH,Exact,Medium,True,False
+T031,46744,google pixel usb-c earbuds,B07M7TJBMJ,Exact,Medium,False,False
+T032,49756,headphones for the tv,B07MKBGH2V,Exact,Medium,True,True
+T033,87472,rf wireless headphones,B07N8H8RKC,Exact,Medium,True,False
+T034,106229,type c earbuds,B07RP9WSQ4,Exact,Medium,False,False
+T035,80953,plantronics wireless earbuds for running,B07V9ZMDX7,Substitute,Medium,True,False
+T036,70475,monoprice headphones,B07YX7K4CP,Exact,Medium,False,False
+T037,106229,type c earbuds,B07ZP76C8K,Exact,Medium,False,False
+T038,90009,samsung ear buds,B084T42XBT,Exact,Medium,True,False
+T039,102766,thinkwrite headphones,B085DR47DP,Exact,Medium,False,False
+T040,54449,iphone earbuds,B086GT4P1B,Exact,Medium,False,True
+T041,75797,open back headphones,B00004SY4H,Exact,High,False,False
+T042,91583,seinhauser earbuds,B001EZYMF4,Exact,High,False,False
+T043,18653,bose noise cancelling over ear headphones,B0054JJ0QW,Exact,High,True,False
+T044,36416,earphones sony,B00FQPCITU,Exact,High,False,False
+T045,112106,wired headphones flesh color microphone,B07F2QF1P4,Substitute,High,False,False
+T046,70475,monoprice headphones,B014399CWK,Exact,High,False,False
+T047,18649,bose night noise cancelling headphones,B01G2EMAT6,Exact,High,False,False
+T048,56224,jojo siwa headphones,B079Z35BYF,Exact,High,False,False
+T049,3882,3d sound headphones,B07C67YG19,Exact,High,True,False
+T050,7124,aftershokz titanium bone conduction headphones,B07DQ184X7,Exact,High,True,False
+T051,112180,wireless headphones without mic,B07N3RPPB7,Exact,High,True,False
+T052,36381,earbuds cordless,B07P89HMFT,Exact,High,True,False
+T053,94289,sleep earphone,B07QXJ693T,Exact,High,False,False
+T054,230,", 1, skullcandy jib wired in-earphone without mic (black)",B07TDS4SG1,Substitute,High,False,False
+T055,96094,sony bluetooth headphones,B07THLNKH3,Exact,High,True,False
+T056,96170,sony wireless headphones,B07TJZLZ9C,Exact,High,True,False
+T057,106229,type c earbuds,B07VPF218D,Exact,High,False,False
+T058,112183,wireless headset for office binaural,B07YP2MV27,Substitute,High,True,False
+T059,49781,headset with microphone,B0818YMXRX,Exact,High,False,False
+T060,112174,wireless headphones,B082WKGD5D,Exact,High,True,False

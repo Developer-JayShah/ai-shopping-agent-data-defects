@@ -1,0 +1,949 @@
+{
+  "version": "reference-catalog-v1",
+  "created_utc": "2026-12-04T16:18:34.504400+00:00",
+  "source": "EDA eligible pool (ESCI + McAuley); facts extracted with AI assistance from full listing text and reviewed by a team member (verifier A)",
+  "n_products": 60,
+  "products_sha256": "dd5df6abfe5b9afce7a59b8200a132497bc2238d48651fd7a59cabe7e6c1d5a6",
+  "products": [
+    {
+      "product_id": "B00004SY4H",
+      "readiness_group": "High",
+      "title": "Sennheiser Professional Audio HD 600 - Audiophile Hi-Res Open Back Dynamic Headphone, Black",
+      "brand": "Sennheiser Professional Audio",
+      "price_usd": 299.95,
+      "connectivity": "wired",
+      "battery_hours": null,
+      "battery_status": "not applicable",
+      "device_compatibility": [],
+      "noise_cancelling": "not stated",
+      "form_factor": "over-ear",
+      "item_weight_g": 258.0
+    },
+    {
+      "product_id": "B001EZYMF4",
+      "readiness_group": "High",
+      "title": "Sennheiser CX300 II CX 300 II Precision Enhanced Bass Earbuds, Black (Discontinued by Manufacturer)",
+      "brand": "Sennheiser",
+      "price_usd": 48.2,
+      "connectivity": "wired",
+      "battery_hours": null,
+      "battery_status": "not applicable",
+      "device_compatibility": [
+        "iphone"
+      ],
+      "noise_cancelling": "passive",
+      "form_factor": "in-ear",
+      "item_weight_g": 4.0
+    },
+    {
+      "product_id": "B0054JJ0QW",
+      "readiness_group": "High",
+      "title": "Bose QuietComfort 15 Acoustic Noise Cancelling Headphones (Discontinued by Manufacturer)",
+      "brand": "Bose",
+      "price_usd": 114.95,
+      "connectivity": "wired",
+      "battery_hours": null,
+      "battery_status": "not applicable",
+      "device_compatibility": [
+        "iphone"
+      ],
+      "noise_cancelling": "active",
+      "form_factor": "over-ear",
+      "item_weight_g": 209.8
+    },
+    {
+      "product_id": "B007BTULVG",
+      "readiness_group": "Medium",
+      "title": "Monoprice Hi-Fi Light Weight Noise Isolationg Over-The-Ear Headphones Ideal for Portable Applications Black",
+      "brand": "Monoprice",
+      "price_usd": 27.76,
+      "connectivity": "wired",
+      "battery_hours": null,
+      "battery_status": "not applicable",
+      "device_compatibility": [
+        "android",
+        "ipad",
+        "iphone",
+        "pc"
+      ],
+      "noise_cancelling": "passive",
+      "form_factor": "over-ear",
+      "item_weight_g": 400.0
+    },
+    {
+      "product_id": "B00FQPCITU",
+      "readiness_group": "High",
+      "title": "Sony In Ear Ultra Lightweight Stereo Bass Earbud Headphones (Black)",
+      "brand": "Sony",
+      "price_usd": 7.99,
+      "connectivity": "wired",
+      "battery_hours": null,
+      "battery_status": "not applicable",
+      "device_compatibility": [
+        "pc"
+      ],
+      "noise_cancelling": "not stated",
+      "form_factor": "in-ear",
+      "item_weight_g": 6.0
+    },
+    {
+      "product_id": "B00QHOCTG6",
+      "readiness_group": "Medium",
+      "title": "SONXTRONIC Xdr-8000 Vertical in Ear Ultralight Sport Running Headband Headphones",
+      "brand": "SONXTRONIC",
+      "price_usd": 24.99,
+      "connectivity": "wired",
+      "battery_hours": null,
+      "battery_status": "not applicable",
+      "device_compatibility": [],
+      "noise_cancelling": "not stated",
+      "form_factor": "in-ear",
+      "item_weight_g": 11.3
+    },
+    {
+      "product_id": "B014399CWK",
+      "readiness_group": "High",
+      "title": "Monoprice 113191 Hi-Fi Lightweight On-Ear Headphones with in-Line Play/Pause Controls and Built-in Microphone, Clear",
+      "brand": "Monoprice",
+      "price_usd": 17.16,
+      "connectivity": "wired",
+      "battery_hours": null,
+      "battery_status": "not applicable",
+      "device_compatibility": [],
+      "noise_cancelling": "not stated",
+      "form_factor": "on-ear",
+      "item_weight_g": 167.8
+    },
+    {
+      "product_id": "B01G2EMAT6",
+      "readiness_group": "High",
+      "title": "Bose QuietComfort 25 Acoustic Noise Cancelling Headphones for Android & Apple Devices - Black - Bundle",
+      "brand": "Bose",
+      "price_usd": 169.97,
+      "connectivity": "wired",
+      "battery_hours": null,
+      "battery_status": "not applicable",
+      "device_compatibility": [
+        "android",
+        "iphone"
+      ],
+      "noise_cancelling": "active",
+      "form_factor": "over-ear",
+      "item_weight_g": 780.2
+    },
+    {
+      "product_id": "B01G491MSY",
+      "readiness_group": "Low",
+      "title": "Bang & Olufsen Beoplay H5 Wireless Bluetooth Earbuds - Dusty Rose",
+      "brand": "B&O PLAY",
+      "price_usd": 336.15,
+      "connectivity": "wireless",
+      "battery_hours": null,
+      "battery_status": "not stated",
+      "device_compatibility": [
+        "phone"
+      ],
+      "noise_cancelling": "not stated",
+      "form_factor": "in-ear",
+      "item_weight_g": 18.1
+    },
+    {
+      "product_id": "B01G8JO5F2",
+      "readiness_group": "Low",
+      "title": "Senso Bluetooth Headphones, Best Wireless Sports Earbuds w/Mic IPX7 Waterproof HD Stereo Sweatproof Earphones for Gym Running Workout Noise Cancelling Earphones Earbuds Noise Cancelling Headsets",
+      "brand": "Senso",
+      "price_usd": 24.96,
+      "connectivity": "wireless",
+      "battery_hours": 8.0,
+      "battery_status": "stated",
+      "device_compatibility": [],
+      "noise_cancelling": "not stated",
+      "form_factor": "in-ear",
+      "item_weight_g": 4.5
+    },
+    {
+      "product_id": "B01KFLGL5Q",
+      "readiness_group": "Medium",
+      "title": "Arama Cell Phone Headset w/Lightweight Secure-Fit Headband, Pro Noise Canceling Mic and in-line Controls 3.5mm Headset for iPhone, Samsung, LG, HTC, BlackBerry Mobile Phone and iPad Tablets (A602MP)",
+      "brand": "Arama",
+      "price_usd": 32.99,
+      "connectivity": "wired",
+      "battery_hours": null,
+      "battery_status": "not applicable",
+      "device_compatibility": [
+        "android",
+        "ipad",
+        "iphone",
+        "phone"
+      ],
+      "noise_cancelling": "not stated",
+      "form_factor": "on-ear",
+      "item_weight_g": 90.7
+    },
+    {
+      "product_id": "B01L1IIEKM",
+      "readiness_group": "Medium",
+      "title": "SENNHEISER HD 559 Open Back Headphone - Black",
+      "brand": "Sennheiser Consumer Audio",
+      "price_usd": 79.95,
+      "connectivity": "wired",
+      "battery_hours": null,
+      "battery_status": "not applicable",
+      "device_compatibility": [],
+      "noise_cancelling": "not stated",
+      "form_factor": "over-ear",
+      "item_weight_g": 680.4
+    },
+    {
+      "product_id": "B01LOQ3BW2",
+      "readiness_group": "Medium",
+      "title": "Samsung Wired Headset Earphone for 3.5mm Jack - White",
+      "brand": "SAMSUNG",
+      "price_usd": 10.99,
+      "connectivity": "wired",
+      "battery_hours": null,
+      "battery_status": "not applicable",
+      "device_compatibility": [
+        "android"
+      ],
+      "noise_cancelling": "not stated",
+      "form_factor": "in-ear",
+      "item_weight_g": 18.1
+    },
+    {
+      "product_id": "B01M0GB8CC",
+      "readiness_group": "Medium",
+      "title": "Apple EarPods Headphones with Lightning Connector. Microphone with Built-in Remote to Control Music, Phone Calls, and Volume. Wired Earbuds for iPhone",
+      "brand": "Apple",
+      "price_usd": 16.99,
+      "connectivity": "wired",
+      "battery_hours": null,
+      "battery_status": "not applicable",
+      "device_compatibility": [
+        "ipad",
+        "iphone"
+      ],
+      "noise_cancelling": "not stated",
+      "form_factor": "in-ear",
+      "item_weight_g": null
+    },
+    {
+      "product_id": "B01MYYW3UA",
+      "readiness_group": "Low",
+      "title": "MAIRDI USB Headset with Microphone for PC, Computer Headset with Mic Noise Canceling for Laptop Teams Zoom Office Work Call Center Business Softphone, Dictation Headset for Dragon Naturelly Speaking",
+      "brand": "MAIRDI",
+      "price_usd": 34.99,
+      "connectivity": "wired",
+      "battery_hours": null,
+      "battery_status": "not applicable",
+      "device_compatibility": [
+        "mac",
+        "pc"
+      ],
+      "noise_cancelling": "not stated",
+      "form_factor": "over-ear",
+      "item_weight_g": 164.4
+    },
+    {
+      "product_id": "B06X16Z7DZ",
+      "readiness_group": "Medium",
+      "title": "Apple EarPods Headphones with 3.5mm Plug. Microphone with Built-in Remote to Control Music, Phone Calls, and Volume. Wired Earbuds",
+      "brand": "Apple",
+      "price_usd": 16.99,
+      "connectivity": "wired",
+      "battery_hours": null,
+      "battery_status": "not applicable",
+      "device_compatibility": [
+        "ipad",
+        "iphone"
+      ],
+      "noise_cancelling": "not stated",
+      "form_factor": "in-ear",
+      "item_weight_g": null
+    },
+    {
+      "product_id": "B0777N9JZ8",
+      "readiness_group": "Low",
+      "title": "BlueParrott B450-XT Noise Canceling Mircophone Headset",
+      "brand": "BlueParrott",
+      "price_usd": 135.98,
+      "connectivity": "wireless",
+      "battery_hours": null,
+      "battery_status": "not stated",
+      "device_compatibility": [],
+      "noise_cancelling": "not stated",
+      "form_factor": "on-ear",
+      "item_weight_g": null
+    },
+    {
+      "product_id": "B077RY9GZD",
+      "readiness_group": "Medium",
+      "title": "Beats Studio3 Wireless Noise Cancelling On-Ear Headphones - Apple W1 Headphone Chip, Class 1 Bluetooth, Active Noise Cancelling, 22 Hours of Listening Time - Shadow Gray (Previous Model)",
+      "brand": "Beats",
+      "price_usd": 248.99,
+      "connectivity": "wireless",
+      "battery_hours": 22.0,
+      "battery_status": "stated",
+      "device_compatibility": [
+        "android",
+        "iphone"
+      ],
+      "noise_cancelling": "active",
+      "form_factor": "over-ear",
+      "item_weight_g": null
+    },
+    {
+      "product_id": "B0783R1TQJ",
+      "readiness_group": "Low",
+      "title": "JLab Audio JBuds Pro Signature Earbuds | Titanium 10mm Drivers | Music Controls, Universal Mic | Custom Fit with Cush Fins | Black",
+      "brand": "JLab",
+      "price_usd": 9.98,
+      "connectivity": "wired",
+      "battery_hours": null,
+      "battery_status": "not applicable",
+      "device_compatibility": [],
+      "noise_cancelling": "passive",
+      "form_factor": "in-ear",
+      "item_weight_g": 36.9
+    },
+    {
+      "product_id": "B078MWP4FB",
+      "readiness_group": "Medium",
+      "title": "Motorola VerveLoop 2+ Super Light, Waterproof, Wireless Stereo Earbuds - Alexa Enabled - (SH020)",
+      "brand": "Motorola",
+      "price_usd": 22.95,
+      "connectivity": "wireless",
+      "battery_hours": 10.0,
+      "battery_status": "stated",
+      "device_compatibility": [],
+      "noise_cancelling": "not stated",
+      "form_factor": "in-ear",
+      "item_weight_g": 22.7
+    },
+    {
+      "product_id": "B079Z35BYF",
+      "readiness_group": "High",
+      "title": "eKids JoJo Siwa Headphones for Kids, Volume Limited Headphones with Parental Controls, Childrens Headphones for School, Home, Travel, Designed for Fans of JoJo Siwa Gifts for Girls",
+      "brand": "eKids",
+      "price_usd": 19.59,
+      "connectivity": "wired",
+      "battery_hours": null,
+      "battery_status": "not applicable",
+      "device_compatibility": [
+        "pc",
+        "phone"
+      ],
+      "noise_cancelling": "not stated",
+      "form_factor": "over-ear",
+      "item_weight_g": 226.8
+    },
+    {
+      "product_id": "B07C67YG19",
+      "readiness_group": "High",
+      "title": "Sony L600 Wireless Digital Surround Dolby Audio Sound Overhead Headphones for Watching TV (WH-L600), Black, 2.1",
+      "brand": "Sony",
+      "price_usd": 399.99,
+      "connectivity": "wireless",
+      "battery_hours": 17.0,
+      "battery_status": "stated",
+      "device_compatibility": [
+        "tv"
+      ],
+      "noise_cancelling": "not stated",
+      "form_factor": "over-ear",
+      "item_weight_g": 453.6
+    },
+    {
+      "product_id": "B07DQ184X7",
+      "readiness_group": "High",
+      "title": "Bluetooth Bone Conduction Headphones - Open Ear Stereo Sport Running Headset w/ Revolutionary Bone Induction Technology for Smart Cycling and Sports, Wireless Bluetooth Audio,Black (PSWBT550.5)",
+      "brand": "Pyle",
+      "price_usd": 65.79,
+      "connectivity": "wireless",
+      "battery_hours": null,
+      "battery_status": "not stated",
+      "device_compatibility": [
+        "android",
+        "iphone",
+        "pc"
+      ],
+      "noise_cancelling": "not stated",
+      "form_factor": "bone conduction",
+      "item_weight_g": 40.8
+    },
+    {
+      "product_id": "B07F2QF1P4",
+      "readiness_group": "High",
+      "title": "Kensington USB-A Hi-Fi Headphones (K97600WW), Black",
+      "brand": "Kensington",
+      "price_usd": 20.79,
+      "connectivity": "wired",
+      "battery_hours": null,
+      "battery_status": "not applicable",
+      "device_compatibility": [
+        "mac",
+        "pc"
+      ],
+      "noise_cancelling": "not stated",
+      "form_factor": "over-ear",
+      "item_weight_g": 136.1
+    },
+    {
+      "product_id": "B07FLYCMQH",
+      "readiness_group": "Medium",
+      "title": "Bang & Olufsen Beoplay E6 In-Ear Wireless Earphones - Black, One Size - 1645300",
+      "brand": "Bang & Olufsen",
+      "price_usd": 249.0,
+      "connectivity": "wireless",
+      "battery_hours": 5.0,
+      "battery_status": "stated",
+      "device_compatibility": [],
+      "noise_cancelling": "not stated",
+      "form_factor": "in-ear",
+      "item_weight_g": 22.7
+    },
+    {
+      "product_id": "B07GX7DVKF",
+      "readiness_group": "Low",
+      "title": "Gabba Goods LED Light Up Unicorn Headphones for Kids",
+      "brand": "Gabba Goods",
+      "price_usd": 15.0,
+      "connectivity": "wired",
+      "battery_hours": null,
+      "battery_status": "not applicable",
+      "device_compatibility": [],
+      "noise_cancelling": "not stated",
+      "form_factor": "over-ear",
+      "item_weight_g": 10.0
+    },
+    {
+      "product_id": "B07KR62YBD",
+      "readiness_group": "Low",
+      "title": "Senso Bluetooth Headphones, Best Wireless Sports Earphones w/Mic IPX7 Waterproof HD Stereo Sweatproof Earbuds for Gym Running Workout 8 Hour Battery Noise Cancelling Headsets (Black Red)",
+      "brand": "Senso",
+      "price_usd": 24.97,
+      "connectivity": "wireless",
+      "battery_hours": 8.0,
+      "battery_status": "stated",
+      "device_compatibility": [
+        "phone"
+      ],
+      "noise_cancelling": "active",
+      "form_factor": "in-ear",
+      "item_weight_g": 0.0
+    },
+    {
+      "product_id": "B07M5GFPQN",
+      "readiness_group": "Low",
+      "title": "SoundPEATS TrueFree True Wireless Earbuds Bluetooth 5.0 in-Ear Stereo Bluetooth Headphones with Microphone Wireless Earphones 15 Hours Playtime, Hands-Free Calls, One-Step Pairing",
+      "brand": "SoundPEATS",
+      "price_usd": 106.88,
+      "connectivity": "wireless",
+      "battery_hours": 4.0,
+      "battery_status": "stated",
+      "device_compatibility": [],
+      "noise_cancelling": "not stated",
+      "form_factor": "in-ear",
+      "item_weight_g": 15.0
+    },
+    {
+      "product_id": "B07M7TJBMJ",
+      "readiness_group": "Medium",
+      "title": "USB Type C Earphones Stereo in Ear Earbuds Headphones with Microphone Noise Cancelling Wired Earbuds with Mic and Volume Control Compatible with Google Pixel 2/XL, Xiaomi, Huawei and More",
+      "brand": "VddSmm",
+      "price_usd": 11.99,
+      "connectivity": "wired",
+      "battery_hours": null,
+      "battery_status": "not applicable",
+      "device_compatibility": [
+        "android"
+      ],
+      "noise_cancelling": "not stated",
+      "form_factor": "in-ear",
+      "item_weight_g": 5.7
+    },
+    {
+      "product_id": "B07MKBGH2V",
+      "readiness_group": "Medium",
+      "title": "Avantree HT5009 40Hrs Wireless Bluetooth Headphones for TV Watching with Transmitter (Digital Optical RCA AUX), Pass-Through Support, 164ft Long Range, Enhanced Volume for Seniors, No Audio Delay",
+      "brand": "Avantree",
+      "price_usd": 119.99,
+      "connectivity": "wireless",
+      "battery_hours": 40.0,
+      "battery_status": "stated",
+      "device_compatibility": [
+        "tv"
+      ],
+      "noise_cancelling": "not stated",
+      "form_factor": "over-ear",
+      "item_weight_g": 280.7
+    },
+    {
+      "product_id": "B07MPZB77S",
+      "readiness_group": "Low",
+      "title": "Creative Outlier Air TWS True Wireless Sweatproof Earphones, Bluetooth 5.0, aptX/AAC, Long Battery Life 30hrs Total, 10hrs Per Charge, Graphene Driver, Dual-Voice Calls, Siri/Google Assistant (Black)",
+      "brand": "Creative",
+      "price_usd": 24.95,
+      "connectivity": "wireless",
+      "battery_hours": 10.0,
+      "battery_status": "stated",
+      "device_compatibility": [],
+      "noise_cancelling": "not stated",
+      "form_factor": "in-ear",
+      "item_weight_g": 10.0
+    },
+    {
+      "product_id": "B07N3RPPB7",
+      "readiness_group": "High",
+      "title": "Audio-Technica ATH-ANC900BT QuietPoint Wireless Active Noise-Cancelling Headphones",
+      "brand": "Audio-Technica",
+      "price_usd": 179.0,
+      "connectivity": "wireless",
+      "battery_hours": 35.0,
+      "battery_status": "stated",
+      "device_compatibility": [],
+      "noise_cancelling": "active",
+      "form_factor": "over-ear",
+      "item_weight_g": 263.7
+    },
+    {
+      "product_id": "B07N8H8RKC",
+      "readiness_group": "Medium",
+      "title": "Insignia - NS-HAWHP2 RF Wireless Over-The-Ear Headphones - Black",
+      "brand": "INSIGNIA",
+      "price_usd": 119.99,
+      "connectivity": "wireless",
+      "battery_hours": null,
+      "battery_status": "not stated",
+      "device_compatibility": [],
+      "noise_cancelling": "not stated",
+      "form_factor": "over-ear",
+      "item_weight_g": 800.0
+    },
+    {
+      "product_id": "B07N98QPKD",
+      "readiness_group": "Low",
+      "title": "Elgin Ruckus Discord Bluetooth Earplug Earbuds | OSHA Compliant Wireless Noise Reduction in-Ear Headphones : Isolating Ear Plug Earphones",
+      "brand": "Elgin",
+      "price_usd": 59.95,
+      "connectivity": "wireless",
+      "battery_hours": 14.0,
+      "battery_status": "stated",
+      "device_compatibility": [],
+      "noise_cancelling": "passive",
+      "form_factor": "in-ear",
+      "item_weight_g": 20.0
+    },
+    {
+      "product_id": "B07P89HMFT",
+      "readiness_group": "High",
+      "title": "Pyle in Ear Wireless Bluetooth Headphones - Waterproof Black Cordless Sports Earbuds Headset Earphones, Ear Buds Wireless Headphones w/Microphone for Audio Video Running Gym Workout Gaming PSWPHP43",
+      "brand": "Pyle",
+      "price_usd": 23.99,
+      "connectivity": "wireless",
+      "battery_hours": 6.0,
+      "battery_status": "stated",
+      "device_compatibility": [
+        "android",
+        "iphone",
+        "pc"
+      ],
+      "noise_cancelling": "not stated",
+      "form_factor": "in-ear",
+      "item_weight_g": 108.9
+    },
+    {
+      "product_id": "B07QH17DGX",
+      "readiness_group": "Low",
+      "title": "GOOJODOQ Bluetooth Sleep Headphones Bluetooth 5.0 Soft in-Ear Sleeping Earbuds,15 Hours Music time,Wireless Sleep Headsets with Built-in Mic for Insomnia, Side Sleeper, Gym, Relaxation and Sports",
+      "brand": "GOOJODOQ",
+      "price_usd": 29.99,
+      "connectivity": "wireless",
+      "battery_hours": 15.0,
+      "battery_status": "stated",
+      "device_compatibility": [],
+      "noise_cancelling": "passive",
+      "form_factor": "in-ear",
+      "item_weight_g": 100.0
+    },
+    {
+      "product_id": "B07QXJ693T",
+      "readiness_group": "High",
+      "title": "DARK WOLF Sleep Earphone Noise Isolation earplugs for Insomnia, in-Ear soundproof Earplug Soft Earbuds with Mic,3.5mm Jack,Gift Earphone Bag (Black)",
+      "brand": "DARK WOLF",
+      "price_usd": 9.99,
+      "connectivity": "wired",
+      "battery_hours": null,
+      "battery_status": "not applicable",
+      "device_compatibility": [
+        "ipad",
+        "iphone",
+        "phone"
+      ],
+      "noise_cancelling": "passive",
+      "form_factor": "in-ear",
+      "item_weight_g": 9.1
+    },
+    {
+      "product_id": "B07QZPD3LY",
+      "readiness_group": "Low",
+      "title": "Skullcandy Ink'd+ In-Ear Earbuds - Cobalt Blue",
+      "brand": "Skullcandy",
+      "price_usd": 11.89,
+      "connectivity": "wired",
+      "battery_hours": null,
+      "battery_status": "not applicable",
+      "device_compatibility": [],
+      "noise_cancelling": "not stated",
+      "form_factor": "in-ear",
+      "item_weight_g": 0.3
+    },
+    {
+      "product_id": "B07RG8GW2R",
+      "readiness_group": "Low",
+      "title": "JBL Tune 120TWS - True Wireless in-Ear Headphone - Black",
+      "brand": "JBL",
+      "price_usd": 62.99,
+      "connectivity": "wireless",
+      "battery_hours": 4.0,
+      "battery_status": "stated",
+      "device_compatibility": [],
+      "noise_cancelling": "not stated",
+      "form_factor": "in-ear",
+      "item_weight_g": 73.0
+    },
+    {
+      "product_id": "B07RP9WSQ4",
+      "readiness_group": "Medium",
+      "title": "WamGra USB C Headphones, HiFi Stereo Type C Earbuds USB C Earphones with Mic & Volume Control Compatible with Google Pixel 7 7a 6 Pro 5,OnePlus 10 9 8,MacBook,iPad Pro,Samsung Galaxy S23 S22 S21-White",
+      "brand": "WamGra",
+      "price_usd": 14.68,
+      "connectivity": "wired",
+      "battery_hours": null,
+      "battery_status": "not applicable",
+      "device_compatibility": [
+        "android",
+        "ipad",
+        "mac"
+      ],
+      "noise_cancelling": "not stated",
+      "form_factor": "in-ear",
+      "item_weight_g": 40.0
+    },
+    {
+      "product_id": "B07TDS4SG1",
+      "readiness_group": "High",
+      "title": "PHILIPS Pro Wired Earbud & in-Ear Headphones with Microphone, in-Ear Headphones with Mic, Powerful Bass, Lightweight, Hi-Res Audio, 3.5mm Jack for Phones and Laptops Comfort Fit",
+      "brand": "PHILIPS",
+      "price_usd": 19.99,
+      "connectivity": "wired",
+      "battery_hours": null,
+      "battery_status": "not applicable",
+      "device_compatibility": [
+        "pc",
+        "phone"
+      ],
+      "noise_cancelling": "passive",
+      "form_factor": "in-ear",
+      "item_weight_g": 45.4
+    },
+    {
+      "product_id": "B07THLNKH3",
+      "readiness_group": "High",
+      "title": "Sony WI-C200 Wireless in-Ear Headset/Headphones with mic for Phone Call, Black (WIC200/B)",
+      "brand": "Sony",
+      "price_usd": 34.99,
+      "connectivity": "wireless",
+      "battery_hours": 15.0,
+      "battery_status": "stated",
+      "device_compatibility": [],
+      "noise_cancelling": "not stated",
+      "form_factor": "in-ear",
+      "item_weight_g": 19.0
+    },
+    {
+      "product_id": "B07TJZLZ9C",
+      "readiness_group": "High",
+      "title": "Sony WI-C200 Wireless in-Ear Headset/Headphones with mic for Phone Call, White (WIC200/W)",
+      "brand": "Sony",
+      "price_usd": 31.99,
+      "connectivity": "wireless",
+      "battery_hours": 15.0,
+      "battery_status": "stated",
+      "device_compatibility": [],
+      "noise_cancelling": "not stated",
+      "form_factor": "in-ear",
+      "item_weight_g": 19.0
+    },
+    {
+      "product_id": "B07V9ZMDX7",
+      "readiness_group": "Medium",
+      "title": "BackBeat PRO 5100 True Wireless Bluetooth Earbuds",
+      "brand": "Plantronics",
+      "price_usd": 34.99,
+      "connectivity": "wireless",
+      "battery_hours": 6.5,
+      "battery_status": "stated",
+      "device_compatibility": [
+        "android",
+        "iphone"
+      ],
+      "noise_cancelling": "passive",
+      "form_factor": "in-ear",
+      "item_weight_g": 5.8
+    },
+    {
+      "product_id": "B07VPF218D",
+      "readiness_group": "High",
+      "title": "USB Type C Earbud Headphones, Hi-Res in-Ear Earphone with Mic Compatible with iPad Pro/MacBook Pro/Air, Google Pixel 3a/xl/3/2, OnePlus 8/7, Motorola, HTC, Sony Xperia, Xiaomi, Essential USB C Phone",
+      "brand": "TRILINK",
+      "price_usd": 19.99,
+      "connectivity": "wired",
+      "battery_hours": null,
+      "battery_status": "not applicable",
+      "device_compatibility": [
+        "android",
+        "ipad",
+        "mac"
+      ],
+      "noise_cancelling": "not stated",
+      "form_factor": "in-ear",
+      "item_weight_g": 81.9
+    },
+    {
+      "product_id": "B07W7QTBB7",
+      "readiness_group": "Low",
+      "title": "Sony WF-1000XM3 True Wireless Noise-Canceling Earbud Headphones (Silver, USA Warranty) Bundle with Ultra-Portable PD/QC Battery Pack and 4-Port USB 3.0 Hub (3 Items)",
+      "brand": "Sony",
+      "price_usd": 199.99,
+      "connectivity": "wireless",
+      "battery_hours": 8.0,
+      "battery_status": "stated",
+      "device_compatibility": [],
+      "noise_cancelling": "active",
+      "form_factor": "in-ear",
+      "item_weight_g": 453.6
+    },
+    {
+      "product_id": "B07XFMHQDP",
+      "readiness_group": "Low",
+      "title": "APEKX Wireless Earbuds Bluetooth 5.3: IPX7 Waterproof, Stereo Sound, Built-in Mic, Earbuds for Gym & Workouts, True Wireless Earphones (Black)",
+      "brand": "APEKX",
+      "price_usd": 27.99,
+      "connectivity": "wireless",
+      "battery_hours": null,
+      "battery_status": "not stated",
+      "device_compatibility": [],
+      "noise_cancelling": "not stated",
+      "form_factor": "in-ear",
+      "item_weight_g": 76.9
+    },
+    {
+      "product_id": "B07YBYN3P9",
+      "readiness_group": "Low",
+      "title": "True Wireless Earbuds - FIIL Bluetooth 5.2 TWS Earbuds, True Wireless Headphones with Stereo Microphone, Support FIIL+ APP, Noise Cancelling Earbuds, Waterproof Earbuds for iPhone & Android",
+      "brand": "FIIL",
+      "price_usd": 69.0,
+      "connectivity": "wireless",
+      "battery_hours": null,
+      "battery_status": "not stated",
+      "device_compatibility": [
+        "android",
+        "iphone"
+      ],
+      "noise_cancelling": "active",
+      "form_factor": "in-ear",
+      "item_weight_g": 18.1
+    },
+    {
+      "product_id": "B07YP2MV27",
+      "readiness_group": "High",
+      "title": "Plantronics Savi 8220 Wireless DECT Headset System 207325-01 with Cleaning Set",
+      "brand": "Plantronics",
+      "price_usd": 249.99,
+      "connectivity": "wireless",
+      "battery_hours": null,
+      "battery_status": "not stated",
+      "device_compatibility": [
+        "pc",
+        "phone"
+      ],
+      "noise_cancelling": "active",
+      "form_factor": "on-ear",
+      "item_weight_g": 907.2
+    },
+    {
+      "product_id": "B07YX7K4CP",
+      "readiness_group": "Medium",
+      "title": "Monolith M570 Over Ear Open Back Planar Magnetic Driver Headphone with a Plush, Padded Headband and Earcups",
+      "brand": "Monoprice",
+      "price_usd": 229.99,
+      "connectivity": "wired",
+      "battery_hours": null,
+      "battery_status": "not applicable",
+      "device_compatibility": [],
+      "noise_cancelling": "not stated",
+      "form_factor": "over-ear",
+      "item_weight_g": 77.7
+    },
+    {
+      "product_id": "B07ZP76C8K",
+      "readiness_group": "Medium",
+      "title": "Betron BS10C Type C Earphones Wired in Ear Headphones with Microphone and Volume Controller for USBC Type Devices",
+      "brand": "Betron",
+      "price_usd": 18.99,
+      "connectivity": "wired",
+      "battery_hours": null,
+      "battery_status": "not applicable",
+      "device_compatibility": [
+        "android"
+      ],
+      "noise_cancelling": "passive",
+      "form_factor": "in-ear",
+      "item_weight_g": 16.0
+    },
+    {
+      "product_id": "B0818YMXRX",
+      "readiness_group": "High",
+      "title": "OneOdio A71 Portable Foldable Gaming Wired Over Ear Headphones with Stereo Sound and 360 Degree Boom Mic for PCs and Electronic Instruments, Black",
+      "brand": "OneOdio",
+      "price_usd": 9.99,
+      "connectivity": "wired",
+      "battery_hours": null,
+      "battery_status": "not applicable",
+      "device_compatibility": [
+        "pc",
+        "phone",
+        "ps4",
+        "xbox"
+      ],
+      "noise_cancelling": "not stated",
+      "form_factor": "over-ear",
+      "item_weight_g": null
+    },
+    {
+      "product_id": "B082WKGD5D",
+      "readiness_group": "High",
+      "title": "JBL TUNE 700BT - Wireless Over-Ear Headphones - Black",
+      "brand": "JBL",
+      "price_usd": 71.24,
+      "connectivity": "wireless",
+      "battery_hours": 27.0,
+      "battery_status": "stated",
+      "device_compatibility": [],
+      "noise_cancelling": "not stated",
+      "form_factor": "over-ear",
+      "item_weight_g": 220.0
+    },
+    {
+      "product_id": "B084T42XBT",
+      "readiness_group": "Medium",
+      "title": "Samsung Galaxy Buds+ R175N True Wireless Earbud Headphones - Red",
+      "brand": "SAMSUNG",
+      "price_usd": 94.97,
+      "connectivity": "wireless",
+      "battery_hours": 11.0,
+      "battery_status": "stated",
+      "device_compatibility": [
+        "android",
+        "iphone"
+      ],
+      "noise_cancelling": "passive",
+      "form_factor": "in-ear",
+      "item_weight_g": 150.3
+    },
+    {
+      "product_id": "B085DR47DP",
+      "readiness_group": "Medium",
+      "title": "ThinkWrite Technologies / TWT Audio Ergo, TW100 | Premium On-Ear Noise Reducing Headphones (3.5mm Jack)",
+      "brand": "ThinkWrite Technologies",
+      "price_usd": 17.99,
+      "connectivity": "wired",
+      "battery_hours": null,
+      "battery_status": "not applicable",
+      "device_compatibility": [
+        "android",
+        "ipad",
+        "pc"
+      ],
+      "noise_cancelling": "passive",
+      "form_factor": "on-ear",
+      "item_weight_g": 96.4
+    },
+    {
+      "product_id": "B086GT4P1B",
+      "readiness_group": "Medium",
+      "title": "PALOVUE Lightning Headphones Earphones Earbuds in-Ear Magnetic MFi Certified with Microphone Compatible iPhone 14 13 12 11 Pro Max iPhone X XS Max XR iPhone 7 8 Plus iPad Metallic Silver",
+      "brand": "PALOVUE",
+      "price_usd": 26.99,
+      "connectivity": "wired",
+      "battery_hours": null,
+      "battery_status": "not applicable",
+      "device_compatibility": [
+        "ipad",
+        "iphone"
+      ],
+      "noise_cancelling": "passive",
+      "form_factor": "in-ear",
+      "item_weight_g": 59.0
+    },
+    {
+      "product_id": "B089NP6N3S",
+      "readiness_group": "Low",
+      "title": "slitinto Bluetooth Headphones, Noise Cancelling Wireless Earbuds, Touch Control in-Ear Headphones, IPX7 Waterproof Bluetooth 5.0 Stereo Earphones, Immersive Sound Premium Deep Bass Headset",
+      "brand": "slitinto",
+      "price_usd": 17.99,
+      "connectivity": "wireless",
+      "battery_hours": 3.5,
+      "battery_status": "stated",
+      "device_compatibility": [],
+      "noise_cancelling": "active",
+      "form_factor": "in-ear",
+      "item_weight_g": 40.0
+    },
+    {
+      "product_id": "B08C9F3LFS",
+      "readiness_group": "Low",
+      "title": "Tribit Active Noise Cancelling Earbuds with CVC8.0 Mics,Wireless Bluetooth Earbuds Deep Bass Call Noise Reduction Comfort Fit,30H Playtime,Fast USB-C Charging for Travel/Work",
+      "brand": "Tribit",
+      "price_usd": 39.99,
+      "connectivity": "wireless",
+      "battery_hours": 30.0,
+      "battery_status": "stated",
+      "device_compatibility": [],
+      "noise_cancelling": "active",
+      "form_factor": "in-ear",
+      "item_weight_g": 328.9
+    },
+    {
+      "product_id": "B08PFL2MXB",
+      "readiness_group": "Low",
+      "title": "Conambo Bluetooth Headset with Microphone,Trucker Bluetooth Headset with Noise Cancelling,22Hrs Call Time,V5.0 Wireless Headset with Mute Button,On Ear Headphones for Cell Phones Business Office",
+      "brand": "Conambo",
+      "price_usd": 36.99,
+      "connectivity": "wireless",
+      "battery_hours": 22.0,
+      "battery_status": "stated",
+      "device_compatibility": [
+        "phone"
+      ],
+      "noise_cancelling": "not stated",
+      "form_factor": "on-ear",
+      "item_weight_g": 189.9
+    },
+    {
+      "product_id": "B08VRLZGMF",
+      "readiness_group": "Low",
+      "title": "Bose Sport Open Earbuds — True Wireless Open Ear Headphones - Sweat Resistant for Running, Walking and Workouts, Black",
+      "brand": "Bose",
+      "price_usd": 449.99,
+      "connectivity": "wireless",
+      "battery_hours": 8.0,
+      "battery_status": "stated",
+      "device_compatibility": [],
+      "noise_cancelling": "not stated",
+      "form_factor": "open-ear",
+      "item_weight_g": 27.2
+    }
+  ]
+}

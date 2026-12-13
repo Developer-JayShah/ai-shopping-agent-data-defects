@@ -1,0 +1,7 @@
+random_seed: 20261203
+tasks_per_readiness_group: 20
+candidates_per_task: 16
+readiness_groups:
+- Low
+- Medium
+- High

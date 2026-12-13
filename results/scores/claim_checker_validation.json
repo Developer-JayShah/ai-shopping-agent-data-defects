@@ -1,0 +1,33 @@
+{
+  "claims_labelled": 100,
+  "of_sample": 100,
+  "raw_agreement": 0.89,
+  "cohens_kappa": 0.863,
+  "rater": "independent LLM rater (blind to checker labels)",
+  "team_spot_check": {
+    "rows_checked": [
+      38,
+      27,
+      79,
+      92,
+      50,
+      16,
+      94,
+      72,
+      87,
+      23,
+      14,
+      41,
+      53,
+      13,
+      89,
+      46,
+      12,
+      67,
+      21,
+      19
+    ],
+    "rows_disagreed": [],
+    "agreement_rate": 1.0
+  }
+}

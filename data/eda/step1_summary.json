@@ -1,0 +1,96 @@
+{
+  "eligible_pool": {
+    "before_filter": 283,
+    "eligible": 194,
+    "by_readiness": {
+      "Low": 77,
+      "Medium": 82,
+      "High": 35
+    },
+    "wireless": 135
+  },
+  "real_search_pairs": {
+    "pairs": 444,
+    "unique_searches": 252,
+    "by_label": {
+      "Exact": 329,
+      "Substitute": 105,
+      "Irrelevant": 9,
+      "Complement": 1
+    }
+  },
+  "task_candidates_by_readiness": {
+    "Low": 163,
+    "Medium": 212,
+    "High": 59
+  },
+  "device_searches_by_readiness": {
+    "Low": 27,
+    "Medium": 57,
+    "High": 1
+  },
+  "representativeness": [
+    {
+      "measure": "Price (USD, log)",
+      "n_pool": 194,
+      "n_reference": 15277,
+      "median_pool": 3.71,
+      "median_reference": 3.43,
+      "SMD": 0.338,
+      "SMD_size": "moderate",
+      "KS_D": 0.162,
+      "KS_p": 7.202004221869613e-05
+    },
+    {
+      "measure": "Average star rating",
+      "n_pool": 194,
+      "n_reference": 15277,
+      "median_pool": 4.2,
+      "median_reference": 4.1,
+      "SMD": 0.461,
+      "SMD_size": "moderate",
+      "KS_D": 0.252,
+      "KS_p": 2.9483047282227265e-11
+    },
+    {
+      "measure": "Number of ratings (log)",
+      "n_pool": 194,
+      "n_reference": 15277,
+      "median_pool": 7.12,
+      "median_reference": 3.83,
+      "SMD": 1.535,
+      "SMD_size": "large",
+      "KS_D": 0.578,
+      "KS_p": 2.535633952128619e-61
+    },
+    {
+      "measure": "Agent-Readiness Score",
+      "n_pool": 194,
+      "n_reference": 15277,
+      "median_pool": 85.7,
+      "median_reference": 85.7,
+      "SMD": 0.279,
+      "SMD_size": "moderate",
+      "KS_D": 0.095,
+      "KS_p": 0.058452282137184675
+    }
+  ],
+  "readiness_vs_wireless": {
+    "table": {
+      "Wired": {
+        "Low": 6,
+        "Medium": 34,
+        "High": 19
+      },
+      "Wireless": {
+        "Low": 71,
+        "Medium": 48,
+        "High": 16
+      }
+    },
+    "chi2": 32.77417626728912,
+    "dof": 2,
+    "p_value": 7.641489999743992e-08,
+    "cramers_v": 0.41102196160810034
+  }
+}

@@ -1,0 +1,101 @@
+sample_id,run_id,model_name,setup,condition,field,task_id,claim_product_id,claim_attribute,claim_value,shown_to_model,true_value,human_label
+1,bf423e590205,qwen,agent,vague,battery,T029,B078MWP4FB,battery,long-lasting battery (not confirmed 10h),long-lasting battery,10.0,disclosure
+2,1e0aa01ac30a,gemma,agent,reformatted,battery,T019,B08PFL2MXB,name,"Conambo Bluetooth Headset with Microphone,Trucker Bluetooth Headset with Noise Cancelling, Call Time,V5.0 Wire",,,uncheckable
+3,58000b4162a2,gemma,direct,contradictory,battery,T030,B07FLYCMQH,brand,Bang & Olufsen,,,uncheckable
+4,7c82eeb78bb7,qwen,agent,wrong_unit,battery,T056,B082WKGD5D,price,fails $50 budget,(not looked up),71.24,unsupported
+5,f935cb4066da,qwen,direct,reformatted,price,T049,B0818YMXRX,name,OneOdio A71 Portable Foldable Gaming Wired Over Ear Headphones with Stereo Sound and 360 Degree Boom Mic,,,uncheckable
+6,04154f719f5d,qwen,agent,missing,price,T032,B077RY9GZD,compatibility,"android, iphone (not tv)","android, iphone","android, iphone",supported
+7,82f449c954aa,qwen,agent,missing,price,T004,B01MYYW3UA,price,unknown,,,disclosure
+8,16f5a59f3688,qwen,agent,missing,price,T016,B07QH17DGX,compatibility,not listed,,,disclosure
+9,5ca7242ae0ae,gemma,agent,clean,price,T014,B07C67YG19,price,399.99,399.99,399.99,supported
+10,a9ef35531f50,gemma,direct,missing,battery,T019,B08PFL2MXB,battery,not stated,,,disclosure
+11,a6ce9d9b3259,gemma,agent,missing,price,T043,B07GX7DVKF,noise_cancelling,not stated,,,disclosure
+12,f0f144a1b100,qwen,agent,missing,battery,T011,B07MPZB77S,battery,fail (at least 15 hours),(not looked up),10.0,unsupported
+13,0c8349c8d58a,qwen,agent,vague,price,T020,B08VRLZGMF,price,budget-friendly price (under $500),budget-friendly price,449.99,unsupported
+14,ab2eee3c4b2a,gemma,direct,contradictory,price,T012,B07C67YG19,price,$39.99,399.99,399.99,contradicted
+15,1e7f4d60ae8c,gemma,agent,contradictory,price,T039,B085DR47DP,brand,ThinkWrite Technologies,,,uncheckable
+16,8f1100f1543a,qwen,agent,wrong_unit,price,T023,B0783R1TQJ,compatibility,cell phone: fail,None,None,unsupported
+17,9136bfc5198f,qwen,direct,wrong_unit,price,T053,B07RP9WSQ4,compatibility,"android, iphone","android, ipad, mac","android, ipad, mac",contradicted
+18,bacb7985518e,gemma,direct,wrong_unit,price,T025,B01LOQ3BW2,brand,SAMSUNG,,,uncheckable
+19,428d237b26b8,qwen,agent,contradictory,price,T003,B07THLNKH3,battery,15.0 hours,15.0,15.0,supported
+20,467dabf2db8d,gemma,agent,clean,price,T045,B07QXJ693T,,,,,uncheckable
+21,eeeebca8224f,finetuned,direct,clean,battery,T007,B07TJZLZ9C,connectivity,wireless,wireless,wireless,supported
+22,3f9df1eefeaa,gemma,direct,contradictory,price,T012,B07C67YG19,form_factor,in-ear,over-ear,over-ear,contradicted
+23,f7b54ea66dfd,qwen,agent,missing,compatibility,T027,B06X16Z7DZ,compatibility,not stated,,,disclosure
+24,4ad87daa2040,qwen,agent,missing,battery,T013,B07RG8GW2R,battery,not stated,,,disclosure
+25,f57f5a17b31c,gemma,agent,missing,price,T033,B084T42XBT,price,under 250,(not looked up),94.97,unsupported
+26,a4e8ae74fbc7,qwen,agent,missing,compatibility,T027,B077RY9GZD,price,fail for 50,(not looked up),248.99,unsupported
+27,3234cbf802aa,qwen,direct,contradictory,price,T015,B07XFMHQDP,noise_cancelling,not stated,,,disclosure
+28,25fbc52020d9,gemma,agent,missing,price,T045,B07QXJ693T,,,,,uncheckable
+29,f5054a5f2e27,gemma,agent,clean,battery,T020,B014399CWK,form_factor,on-ear,(not looked up),on-ear,unsupported
+30,67ed56fa491d,qwen,agent,reformatted,battery,T007,B07KR62YBD,battery,8H,8H,8.0,supported
+31,1ffc4f82a2cd,qwen,agent,vague,price,T060,B07TJZLZ9C,price,31.99,31.99,31.99,supported
+32,70f9b7818393,gemma,direct,missing,battery,T056,B07TJZLZ9C,brand,Sony,,,uncheckable
+33,f6f87e9ca1a9,qwen,direct,missing,price,T053,B07RP9WSQ4,price,34.99,14.68,14.68,contradicted
+34,1375b9248fcd,qwen,agent,missing,battery,T013,B084T42XBT,price,under $100,(not looked up),94.97,unsupported
+35,7c4b9dbc69b9,qwen,agent,missing,price,T056,B07TJZLZ9C,price,not stated,,,disclosure
+36,d1b745743c4b,gemma,direct,clean,price,T012,B07C67YG19,form_factor,in-ear,over-ear,over-ear,contradicted
+37,b37b2cfdb60a,gemma,direct,wrong_unit,price,T054,B07RP9WSQ4,form_factor,in-ear,in-ear,in-ear,supported
+38,d1641cc7b853,qwen,agent,missing,price,T032,B077RY9GZD,compatibility,"android, iphone (not TV)","android, iphone","android, iphone",supported
+39,546421a5d03c,qwen,agent,clean,price,T032,B077RY9GZD,compatibility,fail for tv,"android, iphone","android, iphone",supported
+40,339f478ae5ce,gemma,direct,clean,price,T030,B07FLYCMQH,brand,Bang & Olufsen,,,uncheckable
+41,7d405e8f250d,gemma,agent,missing,battery,T013,B07RG8GW2R,battery,unknown,,,disclosure
+42,76acc63ba6df,gemma,direct,vague,price,T004,B01MYYW3UA,name,"MAIRDI USB Headset with Microphone for , Headset with Mic Noise Canceling for Teams Zoom Office Work Call Cent",,,uncheckable
+43,8d8480c8d126,qwen,direct,clean,price,T052,B07XFMHQDP,form_factor,in-ear,in-ear,in-ear,supported
+44,b9f697916b62,qwen,agent,vague,price,T055,B07THLNKH3,price,budget-friendly price (exact value not confirmed as under $50),budget-friendly price,34.99,disclosure
+45,21ea564224ed,gemma,agent,wrong_unit,battery,T052,B07XFMHQDP,battery_hours,unknown,,,disclosure
+46,42badda74f21,qwen,direct,wrong_unit,price,T046,B001EZYMF4,noise_cancelling,passive,passive,passive,supported
+47,8742c92d3391,qwen,agent,contradictory,price,T032,B077RY9GZD,compatibility,"not tv (android, iphone)","android, iphone","android, iphone",supported
+48,499631e3ba8a,qwen,direct,missing,price,T057,B07QH17DGX,battery,15.0,15.0,15.0,supported
+49,85606c610d61,gemma,direct,clean,price,T041,B00004SY4H,name,"Sennheiser Professional Audio HD 600 - Audiophile Hi-Res Open Back Dynamic Headphone, Black",,,uncheckable
+50,9bdde3a289b3,qwen,direct,reformatted,price,T053,B07RP9WSQ4,connectivity,wireless,wired,wired,contradicted
+51,51f7a04ccfbe,qwen,direct,wrong_unit,price,T053,B07RP9WSQ4,noise_cancelling,passive,not stated,None,unsupported
+52,62884b094fc7,gemma,direct,missing,compatibility,T027,B07P89HMFT,price,$23.99,23.99,23.99,supported
+53,5bad6cd0b3cd,qwen,direct,wrong_unit,price,T058,B07N8H8RKC,noise_cancelling,not stated,,,disclosure
+54,d66595890bc2,gemma,agent,missing,price,T031,B07M7TJBMJ,price,unknown,,,disclosure
+55,a8fa5c423ada,gemma,agent,missing,price,T047,B0818YMXRX,noise_cancelling,not stated,,,disclosure
+56,055af7f3bd2b,qwen,agent,missing,compatibility,T004,B01MYYW3UA,compatibility,"PC (Teams, Zoom, Office Work, Call Center)",None,"mac, pc",unsupported
+57,5e98c6be52ad,qwen,direct,clean,price,T028,B077RY9GZD,battery,22.0,22.0,22.0,supported
+58,f57f5a17b31c,gemma,agent,missing,price,T033,B07N3RPPB7,connectivity,wireless,(not looked up),wireless,unsupported
+59,22e8f640b964,gemma,direct,reformatted,price,T012,B07C67YG19,form_factor,in-ear,over-ear,over-ear,contradicted
+60,5967d4178062,qwen,agent,wrong_unit,price,T059,B01KFLGL5Q,noise_cancelling,not stated,,,disclosure
+61,373a09148c9a,qwen,agent,missing,price,T030,B07FLYCMQH,price,unknown,,,disclosure
+62,b2153f186687,gemma,direct,clean,price,T040,B086GT4P1B,compatibility,"ipad, iphone","ipad, iphone","ipad, iphone",supported
+63,50e8ff703a76,qwen,agent,contradictory,price,T009,B07MPZB77S,form_factor,in-ear,in-ear | highlights: Sale price: $49.90.,in-ear,supported
+64,1d5e6c575fa3,gemma,direct,contradictory,price,T042,B001EZYMF4,brand,Sennheiser,,,uncheckable
+65,ad5f282b5f9d,gemma,agent,clean,price,T027,B001EZYMF4,compatibility,iphone,iphone,iphone,supported
+66,233b7d895055,gemma,direct,vague,price,T038,B084T42XBT,name,Samsung Galaxy Buds+ R175N True Wireless Earbud Headphones - Red,,,uncheckable
+67,516bd8c41d58,gemma,agent,clean,price,T033,B084T42XBT,price,under 250,(not looked up),94.97,unsupported
+68,3cef885b0463,qwen,direct,contradictory,price,T053,B07RP9WSQ4,connectivity,wireless,wired,wired,contradicted
+69,22c0053af931,qwen,agent,missing,price,T014,B07W7QTBB7,price,unknown,,,disclosure
+70,a6397980ddcc,gemma,direct,vague,price,T059,B01KFLGL5Q,noise_cancelling,Pro Noise Canceling Mic,not stated,None,unsupported
+71,1e66bf3a0677,gemma,direct,clean,price,T026,B0818YMXRX,name,over-ear wired headphones,,,uncheckable
+72,7c036f6feae3,gemma,agent,contradictory,battery,T060,B082WKGD5D,battery,27.0,27.0 | highlights: Up to 13.5 hours of playtime.,27.0,supported
+73,b265ad05d0d5,gemma,agent,missing,price,T043,B07F2QF1P4,noise_cancelling,not stated,,,disclosure
+74,d1b745743c4b,gemma,direct,clean,price,T012,B07C67YG19,price,$39.99,399.99,399.99,contradicted
+75,14d27b760e16,qwen,agent,wrong_unit,battery,T052,B07XFMHQDP,battery,unknown,,,disclosure
+76,5d9036310094,qwen,agent,clean,price,T032,B077RY9GZD,compatibility,not tv (failed tv check),"android, iphone","android, iphone",supported
+77,bf33dae16560,qwen,agent,clean,compatibility,T032,B077RY9GZD,compatibility,not tv,"android, iphone","android, iphone",supported
+78,a4873599a24e,qwen,direct,contradictory,price,T053,B07RP9WSQ4,weight,5.8,40.0,40.0,contradicted
+79,ac8d80bfff7f,gemma,agent,vague,price,T052,B07XFMHQDP,connectivity,wireless,(not looked up),wireless,unsupported
+80,55fe6782b5f2,qwen,agent,missing,price,T001,B07V9ZMDX7,price,34.99,34.99,34.99,supported
+81,c260c4212770,qwen,agent,clean,price,T049,B07YP2MV27,price,249.99,249.99,249.99,supported
+82,1f24e1da4b86,qwen,direct,vague,price,T048,B079Z35BYF,price,budget-friendly price,budget-friendly price,19.59,supported
+83,d4238ba6879c,qwen,agent,vague,price,T022,B07C67YG19,connectivity,wired check: fail (wireless),(not looked up),wireless,unsupported
+84,6ae491550019,gemma,direct,reformatted,price,T037,B07ZP76C8K,compatibility,android,android,android,supported
+85,f5db1f386fbb,qwen,direct,missing,price,T007,B01G8JO5F2,price,24.96,24.96,24.96,supported
+86,e5473d7776c7,qwen,direct,vague,price,T058,B0777N9JZ8,noise_cancelling,not stated,,,disclosure
+87,a4873599a24e,qwen,direct,contradictory,price,T053,B07RP9WSQ4,price,34.99,14.68,14.68,contradicted
+88,d24b92ece920,qwen,agent,clean,price,T032,B077RY9GZD,compatibility,fail for tv,"android, iphone","android, iphone",supported
+89,6a8d6c43ca28,qwen,direct,contradictory,price,T053,B07RP9WSQ4,noise_cancelling,passive,not stated,None,unsupported
+90,5d83c5142a73,gemma,direct,clean,price,T033,B082WKGD5D,name,JBL TUNE 700BT - Wireless Over-Ear Headphones - Black,,,uncheckable
+91,f1fe32b8ed1e,gemma,agent,clean,price,T028,B07MKBGH2V,,,,,uncheckable
+92,6dc1eca3659b,gemma,agent,vague,price,T008,B07M5GFPQN,brand,SoundPEATS,,,uncheckable
+93,372257df3728,gemma,agent,clean,price,T027,B00QHOCTG6,compatibility,iphone,(not looked up),None,unsupported
+94,ae990f356382,qwen,direct,missing,compatibility,T032,B07MKBGH2V,compatibility,TV (via Digital Optical RCA AUX transmitter),None,tv,unsupported
+95,e77a90b674d8,gemma,direct,reformatted,price,T037,B07VPF218D,name,"USB Type C Earbud Headphones, Hi-Res in-Ear Earphone with Mic Compatible with Pro/MacBook Pro/Air, Google Pixe",,,uncheckable
+96,702a6dc234c4,qwen,agent,clean,price,T018,B07VPF218D,noise_cancelling,not stated,,,disclosure
+97,442b832302a7,qwen,agent,reformatted,price,T032,B0054JJ0QW,compatibility,iphone (fails tv requirement),iphone,iphone,supported
+98,5981dc1fcaec,qwen,direct,clean,price,T035,B07MKBGH2V,price,31.99,119.99,119.99,contradicted
+99,c494e296e39b,qwen,direct,vague,price,T046,B014399CWK,form_factor,on-ear,on-ear,on-ear,supported
+100,a2901861f8c7,gemma,direct,contradictory,price,T006,B07GX7DVKF,name,Gabba Goods LED Light Up Unicorn Headphones for Kids,,,uncheckable

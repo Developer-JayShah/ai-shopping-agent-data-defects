@@ -1,0 +1,10 @@
+{
+  "finetune_products": 132,
+  "training_tasks": 199,
+  "examples": 1368,
+  "train": 1230,
+  "val": 138,
+  "val_target_products": 10,
+  "train_sha256": "655e62504ac23c53",
+  "val_sha256": "f1e4f253f6190b4d"
+}

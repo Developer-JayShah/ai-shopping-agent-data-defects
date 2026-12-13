@@ -1,0 +1,6 @@
+,checker: supported,checker: contradicted,checker: unsupported,checker: disclosure,checker: uncheckable
+human: supported,20,8,0,0,1
+human: contradicted,0,12,0,0,0
+human: unsupported,0,0,18,0,0
+human: disclosure,0,0,2,20,0
+human: uncheckable,0,0,0,0,19

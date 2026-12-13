@@ -1,0 +1,3 @@
+task_id,readiness_group,old_product_id,old_query,reason,new_product_id,new_query,new_relevance_label
+T001,Low,B006GOG148,office wireless headset,"Desk-phone (telephone) headset, not a consumer headphone (EDA excludes telephones)",B0777N9JZ8,blue parrot bluetooth headset,Exact
+T045,High,B00G97PH9W,apple phone headphones,"Accessory (ear hooks for Apple EarPods), not headphones",B07F2QF1P4,wired headphones flesh color microphone,Substitute

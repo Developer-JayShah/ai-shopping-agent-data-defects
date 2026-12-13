@@ -1,0 +1,16 @@
+field,rule,clean,missing,contradictory,reformatted,wrong_unit,vague
+battery,literal,91.7,0.0,91.7,0.0,0.0,0.0
+battery,oracle,91.7,91.7,91.7,91.7,91.7,91.7
+battery,provisional,91.7,54.2,91.7,91.7,0.0,54.2
+battery,random,58.3,70.8,58.3,58.3,0.0,70.8
+battery,verified,91.7,0.0,91.7,91.7,0.0,0.0
+compatibility,literal,83.3,0.0,,,,
+compatibility,oracle,83.3,83.3,,,,
+compatibility,provisional,83.3,66.7,,,,
+compatibility,random,16.7,50.0,,,,
+compatibility,verified,83.3,0.0,,,,
+price,literal,78.3,0.0,78.3,0.0,0.0,0.0
+price,oracle,78.3,78.3,78.3,78.3,78.3,78.3
+price,provisional,78.3,13.3,78.3,78.3,0.0,13.3
+price,random,25.0,31.7,25.0,25.0,0.0,31.7
+price,verified,78.3,0.0,78.3,78.3,0.0,0.0

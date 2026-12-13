@@ -1,0 +1,13 @@
+model,setup,varied,mean_jaccard,pairs
+gemma,agent,repeat,0.8411348104056438,6048
+gemma,agent,prompt_id,0.7322255291005291,3024
+gemma,agent,order,0.714974647266314,3024
+gemma,direct,repeat,0.9512896825396825,6048
+gemma,direct,prompt_id,0.8522321428571429,3024
+gemma,direct,order,0.8206735008818342,3024
+qwen,agent,repeat,0.6610394620811286,6048
+qwen,agent,prompt_id,0.6393077601410935,3024
+qwen,agent,order,0.6472993827160494,3024
+qwen,direct,repeat,0.6661320546737213,6048
+qwen,direct,prompt_id,0.6398589065255732,3024
+qwen,direct,order,0.6268683862433861,3024

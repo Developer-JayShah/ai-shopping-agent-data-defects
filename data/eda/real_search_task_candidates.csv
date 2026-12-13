@@ -1,0 +1,435 @@
+query_id,query,product_id,relevance_label,readiness_group,is_wireless,mentions_device
+230,", 1, skullcandy jib wired in-earphone without mic (black)",B07TDS4SG1,Substitute,High,False,False
+230,", 1, skullcandy jib wired in-earphone without mic (black)",B01MA1MJ6H,Substitute,Medium,False,False
+685,1 bluetooth earphone with mic that will not fall out,B07XFMHQDP,Exact,Low,True,False
+685,1 bluetooth earphone with mic that will not fall out,B07HBTYBMB,Exact,Low,True,False
+726,1 ear wired headphones without mic,B07L1RQDJM,Substitute,High,False,False
+727,1 earphone with mic that will not fall out,B07XFMHQDP,Exact,Low,True,False
+727,1 earphone with mic that will not fall out,B07L1RQDJM,Exact,High,False,False
+727,1 earphone with mic that will not fall out,B01MA1MJ6H,Exact,Medium,False,False
+727,1 earphone with mic that will not fall out,B0060RBZA6,Exact,Medium,True,False
+879,1 set of earbuds without microphone,B07L1RQDJM,Substitute,High,False,False
+1696,11 iphone earbuds without connect to bluetooth,B01M0GB8CC,Exact,Medium,False,True
+2439,1more colorbuds true wireless earbuds,B08J46PGHV,Exact,Medium,True,False
+3508,3.5mm jack ear buds,B06X16Z7DZ,Exact,Medium,False,False
+3882,3d sound headphones,B07C67YG19,Exact,High,True,False
+7124,aftershokz titanium bone conduction headphones,B07Z62P4J1,Exact,High,True,False
+7124,aftershokz titanium bone conduction headphones,B07RVPV7Q7,Exact,Low,True,False
+7124,aftershokz titanium bone conduction headphones,B07DQ184X7,Exact,High,True,False
+7127,ag earbuds,B08VRLZGMF,Substitute,Low,True,False
+7570,airpods pro,B01M0GB8CC,Substitute,Medium,False,False
+7570,airpods pro,B06X16Z7DZ,Exact,Medium,False,False
+7582,airpods samsung,B07NLLLXNX,Exact,Medium,True,False
+7687,akg earbuds,B082QPHYZQ,Substitute,Medium,True,False
+7687,akg earbuds,B088D4QWT7,Exact,Medium,True,False
+7687,akg earbuds,B07G96L41J,Exact,Medium,True,False
+7687,akg earbuds,B07FDHPPFT,Exact,Medium,False,False
+7687,akg earbuds,B07TWB1R8B,Exact,Medium,False,False
+7687,akg earbuds,B01MA1MJ6H,Substitute,Medium,False,False
+7894,alexa headphones,B087NHB75D,Exact,Medium,True,False
+7894,alexa headphones,B079GPFLT1,Exact,Medium,True,False
+8526,amazon choice wireless headphones,B01G8JO5F2,Exact,Low,True,False
+9622,apple - earpods™ with remote and mic,B06X16Z7DZ,Exact,Medium,False,False
+9644,apple airpods noise cancelling,B07YBYN3P9,Substitute,Low,True,False
+9644,apple airpods noise cancelling,B01M0GB8CC,Substitute,Medium,False,False
+9645,apple airpods pro,B01M0GB8CC,Substitute,Medium,False,False
+9689,apple ear pods with lightning connector,B01M0GB8CC,Exact,Medium,False,False
+9690,apple earbuds,B086GT4P1B,Substitute,Medium,False,False
+9690,apple earbuds,B083LT8Z25,Exact,Medium,False,False
+9690,apple earbuds,B01M0GB8CC,Exact,Medium,False,False
+9691,apple earphones,B086GT4P1B,Exact,Medium,False,False
+9691,apple earphones,B01M0GB8CC,Exact,Medium,False,False
+9692,apple earpods,B06X16Z7DZ,Exact,Medium,False,False
+9700,apple headphones,B06X16Z7DZ,Exact,Medium,False,False
+9700,apple headphones,B01M0GB8CC,Exact,Medium,False,False
+9772,apple phone headphones,B00G97PH9W,Exact,High,False,True
+9977,apt x wireless earbuds,B07MPZB77S,Exact,Low,True,False
+10428,around the neck bluetooth ear buds,B07TYQBGS3,Exact,Low,True,False
+10583,artiste wireless tv headphones,B07GDDL99H,Substitute,Medium,True,True
+10583,artiste wireless tv headphones,B075L7G2N7,Substitute,Medium,True,True
+10805,astro headset xbox one,B07D3NPDL1,Exact,Low,False,True
+12999,bang and olufsen earbuds,B07FLYCMQH,Exact,Medium,True,False
+12999,bang and olufsen earbuds,B07BBWM6X2,Exact,Low,True,False
+12999,bang and olufsen earbuds,B01G491MSY,Exact,Low,True,False
+13001,bang and olufsen wireless headphones,B07BBWM6X2,Exact,Low,True,False
+13001,bang and olufsen wireless headphones,B01MSZSJE9,Substitute,Medium,True,False
+14374,beats earbuds,B07RG8GW2R,Exact,Low,True,False
+14384,beats solo 3 wireless headphones,B077RY9GZD,Substitute,Medium,True,False
+14388,beats wireless earbuds,B07RG8GW2R,Substitute,Low,True,False
+14390,beats workout headphones,B07KR62YBD,Exact,Low,True,False
+14391,beats x wireless earbuds,B07QNL1HH7,Exact,Low,True,False
+14731,behringer headphone,B07G74V1YP,Substitute,Medium,False,False
+15031,best bone conduction headphones,B07RVPV7Q7,Exact,Low,True,False
+15031,best bone conduction headphones,B06X9Y361F,Exact,Low,True,False
+15136,best outdoor running headphones,B07PBS21V8,Exact,Low,True,False
+15136,best outdoor running headphones,B07KR62YBD,Exact,Low,True,False
+15136,best outdoor running headphones,B01G8JO5F2,Exact,Low,True,False
+17434,blue parrot bluetooth headset,B0777N9JZ8,Exact,Low,True,False
+17571,bluetooth earbuds,B07TYQBGS3,Exact,Low,True,False
+17574,bluetooth earphones,B07KR62YBD,Exact,Low,True,False
+17583,bluetooth headphones,B08BKL2D2P,Exact,Low,True,False
+17583,bluetooth headphones,B07WDRPXLB,Exact,Medium,True,False
+17584,bluetooth headphones ear plugs for work,B07N98QPKD,Exact,Low,True,False
+17584,bluetooth headphones ear plugs for work,B0087IH2JY,Substitute,Low,False,False
+17584,bluetooth headphones ear plugs for work,B0083E8ZQQ,Substitute,High,False,False
+17585,bluetooth headphones iphone,B07HBTYBMB,Exact,Low,True,True
+17586,bluetooth headphones no buttons,B07HBTYBMB,Exact,Low,True,False
+17587,bluetooth headphones over ear,B07X5F81JS,Exact,High,True,False
+17588,bluetooth headphones quality,B07HBTYBMB,Substitute,Low,True,False
+17589,bluetooth headset,B07HBTYBMB,Exact,Low,True,False
+17591,bluetooth headset with microphone,B07HBTYBMB,Exact,Low,True,False
+17592,bluetooth headsets,B07HBTYBMB,Exact,Low,True,False
+17645,bluetooth workout headphones,B07KR62YBD,Exact,Low,True,False
+17695,blutooth head set,B07HBTYBMB,Exact,Low,True,False
+18194,boltune noise canceling headphones,B08C9F3LFS,Substitute,Low,True,False
+18258,bone conduction headphones,B06X9Y361F,Exact,Low,True,False
+18633,bose airpods,B07RG8GW2R,Substitute,Low,True,False
+18639,bose earbuds,B07RG8GW2R,Substitute,Low,True,False
+18639,bose earbuds,B01HETFQA8,Substitute,Low,True,False
+18641,bose headphones,B075V33WMN,Exact,Medium,False,False
+18641,bose headphones,B07RG8GW2R,Substitute,Low,True,False
+18641,bose headphones,B01HETFQA8,Exact,Low,True,False
+18649,bose night noise cancelling headphones,B07NXDPLJ9,Exact,High,True,False
+18649,bose night noise cancelling headphones,B01G2EMAT6,Exact,High,False,False
+18650,bose noise cancelling earbuds,B01HETFQA8,Exact,Low,True,False
+18651,bose noise cancelling headphones,B01G2EMAT6,Exact,High,False,False
+18651,bose noise cancelling headphones,B075V33WMN,Exact,Medium,False,False
+18651,bose noise cancelling headphones,B01HETFQA8,Exact,Low,True,False
+18652,bose noise cancelling headphones white,B07X5F81JS,Exact,High,True,False
+18652,bose noise cancelling headphones white,B075V33WMN,Substitute,Medium,False,False
+18652,bose noise cancelling headphones white,B07NXDPLJ9,Substitute,High,True,False
+18652,bose noise cancelling headphones white,B01HETFQA8,Substitute,Low,True,False
+18653,bose noise cancelling over ear headphones,B075V33WMN,Exact,Medium,False,False
+18653,bose noise cancelling over ear headphones,B01G2EMAT6,Exact,High,False,False
+18653,bose noise cancelling over ear headphones,B0054JJ0QW,Exact,High,True,False
+18660,bose sleep earbuds noise cancelling,B07NXDPLJ9,Substitute,High,True,False
+18678,bose sport wireless headphones bluetooth,B07X5F81JS,Exact,High,True,False
+18678,bose sport wireless headphones bluetooth,B07NXDPLJ9,Exact,High,True,False
+18678,bose sport wireless headphones bluetooth,B01HETFQA8,Exact,Low,True,False
+18681,bose wireless earbuds,B07NXDPLJ9,Substitute,High,True,False
+18681,bose wireless earbuds,B07X5F81JS,Substitute,High,True,False
+18681,bose wireless earbuds,B01HETFQA8,Exact,Low,True,False
+18682,bose wireless headphones,B01HETFQA8,Exact,Low,True,False
+20487,bulk headphones,B082KN3MCW,Exact,Low,True,False
+20487,bulk headphones,B01M0GB8CC,Exact,Medium,False,False
+21616,call center usb headset,B07NQ6JQ3D,Exact,Low,True,False
+21616,call center usb headset,B01MYYW3UA,Exact,Low,True,False
+23793,cat ear kids headphones,B07VGP8XBZ,Substitute,High,False,False
+23793,cat ear kids headphones,B006XA7JY6,Substitute,High,False,False
+24257,cell phone headset,B087JLGZLN,Exact,Low,True,True
+24257,cell phone headset,B07V8MW5FF,Exact,Medium,False,True
+24257,cell phone headset,B07HBTYBMB,Exact,Low,True,True
+24257,cell phone headset,B06XSSVHMN,Exact,Low,True,True
+24257,cell phone headset,B01KFLGL5Q,Exact,Medium,False,True
+25078,cheap ear buds for android phones,B07HBTYBMB,Exact,Low,True,True
+28363,computer headset with microphone,B08ZKC3M12,Exact,Medium,False,True
+28402,computer usb headset with microphone,B08837MWJN,Exact,Medium,False,True
+28402,computer usb headset with microphone,B08517XCCJ,Exact,Medium,False,True
+28402,computer usb headset with microphone,B07NQ6JQ3D,Exact,Low,True,True
+28522,connect headset to another device,B07HBTYBMB,Exact,Low,True,False
+29025,cordless earbuds for iphone,B081PN6JKN,Exact,Low,True,True
+29028,cordless iphone earbuds,B081PN6JKN,Exact,Low,True,True
+29028,cordless iphone earbuds,B07YBYN3P9,Exact,Low,True,True
+36330,ear buds,B06X16Z7DZ,Exact,Medium,False,False
+36330,ear buds,B07L1RQDJM,Exact,High,False,False
+36331,ear buds for i phone,B01M0GB8CC,Exact,Medium,False,True
+36349,ear phones,B01M0GB8CC,Exact,Medium,False,False
+36349,ear phones,B07L1RQDJM,Exact,High,False,False
+36350,ear phones for cell phones with microphone,B07HBTYBMB,Exact,Low,True,False
+36351,ear phones for iphone 7,B01M0GB8CC,Exact,Medium,False,True
+36358,ear pods apple,B01M0GB8CC,Exact,Medium,False,False
+36373,earbud,B06X16Z7DZ,Substitute,Medium,False,False
+36374,earbud headphones,B07L1RQDJM,Exact,High,False,False
+36374,earbud headphones,B01M0GB8CC,Exact,Medium,False,False
+36377,earbuds,B01M0GB8CC,Exact,Medium,False,False
+36377,earbuds,B06X16Z7DZ,Exact,Medium,False,False
+36377,earbuds,B07L1RQDJM,Exact,High,False,False
+36377,earbuds,B07QZPD3LY,Exact,Low,True,False
+36378,earbuds apple,B01M0GB8CC,Exact,Medium,False,False
+36379,earbuds bluetooth,B07TYQBGS3,Exact,Low,True,False
+36381,earbuds cordless,B081PN6JKN,Exact,Low,True,False
+36381,earbuds cordless,B07YBYN3P9,Exact,Low,True,False
+36381,earbuds cordless,B07P89HMFT,Exact,High,True,False
+36382,earbuds for iphone xr,B01M0GB8CC,Substitute,Medium,False,True
+36383,earbuds not in ear,B08VRLZGMF,Exact,Low,True,False
+36384,earbuds redmi,B07TZHNN92,Exact,Medium,True,False
+36385,earbuds samsung,B07RKLNS3K,Substitute,Low,True,False
+36385,earbuds samsung,B01LOQ3BW2,Exact,Medium,True,False
+36386,earbuds sport,B07XFMHQDP,Exact,Low,True,False
+36386,earbuds sport,B07KR62YBD,Exact,Low,True,False
+36390,earbuds with microphone,B06X16Z7DZ,Exact,Medium,False,False
+36409,earphones,B01M0GB8CC,Substitute,Medium,False,False
+36409,earphones,B01MA1MJ6H,Exact,Medium,False,False
+36409,earphones,B07L1RQDJM,Exact,High,False,False
+36409,earphones,B07TGTSKSH,Exact,Medium,False,False
+36412,earphones for a computer,B06X16Z7DZ,Exact,Medium,False,True
+36413,earphones for iphone 8,B086GT4P1B,Exact,Medium,False,True
+36413,earphones for iphone 8,B01M0GB8CC,Exact,Medium,False,True
+36415,earphones for tv listening wireless,B082KN3MCW,Exact,Low,True,True
+36415,earphones for tv listening wireless,B07YF89HXC,Exact,Medium,True,True
+36415,earphones for tv listening wireless,B07WRXD37V,Exact,Medium,True,True
+36415,earphones for tv listening wireless,B07HP1N2RC,Exact,Low,True,True
+36415,earphones for tv listening wireless,B07GDDL99H,Exact,Medium,True,True
+36415,earphones for tv listening wireless,B07DWWXZQ5,Exact,Medium,True,True
+36416,earphones sony,B07THLNKH3,Exact,High,True,False
+36416,earphones sony,B07TDS4SG1,Substitute,High,False,False
+36416,earphones sony,B00FQPCITU,Exact,High,False,False
+36418,earphones with microphone and volume control,B01MA1MJ6H,Exact,Medium,False,False
+36423,earpods,B06X16Z7DZ,Exact,Medium,False,False
+36427,earpods with lightning connector,B086GT4P1B,Exact,Medium,False,False
+36427,earpods with lightning connector,B01M0GB8CC,Exact,Medium,False,False
+36506,easy kz ear buds,B07KN3Y1Z7,Substitute,High,False,False
+36506,easy kz ear buds,B01N9EX77U,Substitute,Medium,False,False
+36506,easy kz ear buds,B01N924VQX,Substitute,Medium,True,False
+37628,encore headphones,B00O4DKGQ2,Substitute,Low,False,False
+38790,extra bass headphones,B01MUGEYT7,Exact,Medium,True,False
+44244,gaming headphones without microphone,B0818YMXRX,Substitute,High,False,False
+44251,gaming headset without microphone pc,B08WR7XNB9,Exact,Low,True,True
+46722,google earbuds,B07RP9WSQ4,Substitute,Medium,False,False
+46722,google earbuds,B07SL5RDMH,Exact,High,False,False
+46744,google pixel usb-c earbuds,B07SL5RDMH,Exact,High,False,False
+46744,google pixel usb-c earbuds,B07RP9WSQ4,Exact,Medium,False,False
+46744,google pixel usb-c earbuds,B07M7TJBMJ,Exact,Medium,False,False
+48953,handsfree bluetooth headset,B07HBTYBMB,Exact,Low,True,False
+49735,headphone,B01M0GB8CC,Substitute,Medium,False,False
+49746,headphone without microphone,B01BDX1IVW,Exact,Low,False,False
+49747,headphones,B07THH5NF1,Exact,Medium,False,False
+49747,headphones,B06X16Z7DZ,Exact,Medium,False,False
+49747,headphones,B01M0GB8CC,Exact,Medium,False,False
+49752,headphones for computer with microphone,B087JLGZLN,Exact,Low,True,True
+49752,headphones for computer with microphone,B06X16Z7DZ,Substitute,Medium,False,True
+49752,headphones for computer with microphone,B01MYYW3UA,Exact,Low,True,True
+49753,headphones for iphone 8,B083LT8Z25,Exact,Medium,False,True
+49753,headphones for iphone 8,B01M0GB8CC,Exact,Medium,False,True
+49756,headphones for the tv,B07MKBGH2V,Exact,Medium,True,True
+49756,headphones for the tv,B082KN3MCW,Exact,Low,True,True
+49756,headphones for the tv,B07GDDL99H,Exact,Medium,True,True
+49756,headphones for the tv,B07HP1N2RC,Exact,Low,True,True
+49756,headphones for the tv,B07KY651ND,Exact,Medium,True,True
+49757,headphones for tv,B07MKBGH2V,Exact,Medium,True,True
+49757,headphones for tv,B07GDDL99H,Exact,Medium,True,True
+49761,headphones over ear wired,B07G74V1YP,Exact,Medium,False,False
+49762,headphones pc,B07G74V1YP,Exact,Medium,False,True
+49765,headphones with microphone,B087JLGZLN,Exact,Low,True,False
+49765,headphones with microphone,B06X16Z7DZ,Substitute,Medium,False,False
+49767,headphones with microphonefor phone,B07V8MW5FF,Exact,Medium,False,True
+49768,headphones without mic,B07ZWNZKZD,Exact,Low,True,False
+49768,headphones without mic,B00I3LUY68,Exact,Medium,False,False
+49770,headphones without wire and no noise,B01M0GB8CC,Substitute,Medium,False,False
+49771,headphones workout,B07KR62YBD,Exact,Low,True,False
+49775,headset,B087JLGZLN,Exact,Low,True,False
+49777,headset bose aviation,B010KRL3KI,Substitute,Low,True,False
+49777,headset bose aviation,B002CJ3NQK,Substitute,Low,True,False
+49777,headset bose aviation,B0011Z9PM2,Substitute,Low,True,False
+49781,headset with microphone,B0818YMXRX,Exact,High,False,False
+49781,headset with microphone,B08517XCCJ,Exact,Medium,False,False
+49781,headset with microphone,B087JLGZLN,Exact,Low,True,False
+49781,headset with microphone,B088CXN3MH,Exact,Low,True,False
+49782,headset with microphone for cell phone,B087JLGZLN,Exact,Low,True,True
+49782,headset with microphone for cell phone,B07V8MW5FF,Exact,Medium,False,True
+49782,headset with microphone for cell phone,B07HBTYBMB,Exact,Low,True,True
+49782,headset with microphone for cell phone,B06XSSVHMN,Exact,Low,True,True
+49782,headset with microphone for cell phone,B01KFLGL5Q,Exact,Medium,False,True
+50943,holy high wireless bluetooth earbuds,B099ZHN61B,Substitute,Low,True,False
+52941,in ear twist headphones,B001EZYMF4,Exact,High,False,False
+54139,iphone 5s earbuds,B06X16Z7DZ,Substitute,Medium,False,True
+54164,iphone 6 plus earphones apple original,B06X16Z7DZ,Exact,Medium,False,True
+54188,iphone 6s earbuds,B06X16Z7DZ,Substitute,Medium,False,True
+54198,iphone 6s plus headphones,B06X16Z7DZ,Exact,Medium,False,True
+54236,iphone 7 earbuds,B083LT8Z25,Exact,Medium,False,True
+54236,iphone 7 earbuds,B01M0GB8CC,Exact,Medium,False,True
+54237,iphone 7 earphones,B01M0GB8CC,Substitute,Medium,False,True
+54239,iphone 7 headphones,B01M0GB8CC,Substitute,Medium,False,True
+54264,iphone 7 plus head phones,B083LT8Z25,Substitute,Medium,False,True
+54264,iphone 7 plus head phones,B01M0GB8CC,Exact,Medium,False,True
+54265,iphone 7 plus headphone,B083LT8Z25,Exact,Medium,False,True
+54265,iphone 7 plus headphone,B01M0GB8CC,Substitute,Medium,False,True
+54449,iphone earbuds,B086GT4P1B,Exact,Medium,False,True
+54449,iphone earbuds,B01M0GB8CC,Exact,Medium,False,True
+54449,iphone earbuds,B06X16Z7DZ,Exact,Medium,False,True
+54451,iphone earphones,B086GT4P1B,Substitute,Medium,False,True
+54451,iphone earphones,B01M0GB8CC,Exact,Medium,False,True
+54451,iphone earphones,B06X16Z7DZ,Exact,Medium,False,True
+54460,iphone headphones,B083LT8Z25,Exact,Medium,False,True
+54460,iphone headphones,B01M0GB8CC,Exact,Medium,False,True
+55279,jabra eclipse bluetooth headset,B00V8O99E0,Substitute,Low,True,False
+55285,jabra usb headset,B08JD7M5RK,Exact,Low,True,False
+55285,jabra usb headset,B01090PWCQ,Exact,Medium,True,False
+55285,jabra usb headset,B006GOG1FC,Exact,Low,True,False
+55286,jabra wireless earbuds,B07RG8GW2R,Substitute,Low,True,False
+55385,jam earbuds,B07XSKX489,Exact,Medium,True,False
+55385,jam earbuds,B07Z129RB9,Exact,High,True,False
+55388,jam wireless headphones,B07XSKX489,Exact,Medium,True,False
+55617,jbl earbuds wired,B07PDNN68X,Exact,Medium,False,False
+55628,jbl free x truly wireless earbuds,B07RG8GW2R,Substitute,Low,True,False
+55628,jbl free x truly wireless earbuds,B079YCNF41,Substitute,Low,True,False
+55638,jbl true wireless ear buds,B07RG8GW2R,Exact,Low,True,False
+55638,jbl true wireless ear buds,B079YCNF41,Substitute,Low,True,False
+55638,jbl true wireless ear buds,B07MBZTLVJ,Substitute,Low,True,False
+55640,jbl wired earphones,B07PDNN68X,Exact,Medium,False,False
+55640,jbl wired earphones,B079YCNF41,Exact,Low,True,False
+56039,jlab earbuds,B0783R1TQJ,Exact,Low,True,False
+56040,jlab wireless earbuds,B07M5GFPQN,Substitute,Low,True,False
+56224,jojo siwa headphones,B079Z35BYF,Exact,High,False,False
+56224,jojo siwa headphones,B074NB59MJ,Exact,Medium,True,False
+58014,kids sony headphones girls,B07DFN8XV8,Exact,Medium,False,False
+58014,kids sony headphones girls,B00I3LUY68,Exact,Medium,False,False
+58014,kids sony headphones girls,B00B9GH16K,Exact,Medium,False,False
+61829,lg headset,B07WDRPXLB,Exact,Medium,True,False
+61829,lg headset,B06XS1J91V,Exact,Medium,True,False
+61844,lg oem headphones,B07PJ1V33R,Substitute,Low,True,False
+62410,lighting wired headphones,B01M0GB8CC,Exact,Medium,False,False
+63291,logitech computer headset with microphone usb,B01MYYW3UA,Substitute,Low,True,True
+63306,logitech headset,B087JLGZLN,Substitute,Low,True,False
+63789,loud bluetooth headset,B07HBTYBMB,Substitute,Low,True,False
+65896,marley earbuds,B083V54RGT,Exact,Low,True,False
+65896,marley earbuds,B07PYLJ89Z,Exact,Medium,True,False
+65896,marley earbuds,B06XWGTK67,Exact,High,True,False
+66249,master dynamics headphones,B07H8S4N36,Substitute,Low,True,False
+68859,microphone headset podcast,B01MYYW3UA,Exact,Low,True,False
+70475,monoprice headphones,B07YX7K4CP,Exact,Medium,False,False
+70475,monoprice headphones,B07JZKJ8MR,Exact,Low,True,False
+70475,monoprice headphones,B079YZF9YS,Substitute,Medium,False,False
+70475,monoprice headphones,B014399CWK,Exact,High,False,False
+70475,monoprice headphones,B007BTULVG,Exact,Medium,False,False
+70988,motorola two way radio headset,B012J1CMPI,Exact,Low,True,False
+70988,motorola two way radio headset,B012J1CLVS,Exact,Low,True,False
+70990,motorola verve loop 2+ bluetooth stereo headset,B07Q2MDX28,Substitute,High,True,False
+70990,motorola verve loop 2+ bluetooth stereo headset,B078MWP4FB,Exact,Medium,True,False
+70990,motorola verve loop 2+ bluetooth stereo headset,B076VVHXXZ,Substitute,Low,True,False
+74160,noise cancelling earbuds samsung,B07NLLLXNX,Exact,Medium,True,False
+74162,noise cancelling headphones,B085DKHY5K,Exact,Low,True,False
+74162,noise cancelling headphones,B079GPFLT1,Exact,Medium,True,False
+74164,noise cancelling headphones under 20,B07Z4RH56Q,Exact,Low,True,False
+74172,noise reduction headphone,B07KY651ND,Substitute,Medium,True,False
+74496,note 9 headphones,B07PJ1V33R,Exact,Low,True,False
+74496,note 9 headphones,B01MA1MJ6H,Exact,Medium,False,False
+75213,office wireless headset,B006GOG148,Exact,Low,True,False
+75755,onn bluetooth earbuds,B097CVYBKP,Substitute,Low,True,False
+75797,open back headphones,B01L1IIEKM,Exact,Medium,False,False
+75797,open back headphones,B00004SY4H,Exact,High,False,False
+76825,over ear headphones,B07G74V1YP,Exact,Medium,False,False
+76859,over-ear headphones,B079GPFLT1,Exact,Medium,True,False
+76879,overhead headphone,B07G74V1YP,Exact,Medium,False,False
+76879,overhead headphone,B00TD1JFIK,Exact,Low,False,False
+76879,overhead headphone,B00QHOCTG6,Exact,Medium,False,False
+76879,overhead headphone,B006T9ZKAQ,Exact,Medium,False,False
+76880,overhead headphone wired,B07ZWNZKZD,Exact,Low,True,False
+76880,overhead headphone wired,B00QHOCTG6,Exact,Medium,False,False
+77150,"padded over ear,boom mic,audio jack headphone",B0818YMXRX,Exact,High,False,False
+77150,"padded over ear,boom mic,audio jack headphone",B06XSSVHMN,Exact,Low,True,False
+77277,pair of bluetooth headphones for tv,B07MKBGH2V,Substitute,Medium,True,True
+79612,phone with headset,B01KFLGL5Q,Substitute,Medium,False,True
+79626,photive bluetooth earbuds,B07PBS21V8,Substitute,Low,True,False
+79626,photive bluetooth earbuds,B01G8JO5F2,Substitute,Low,True,False
+80948,plantronics bluetooth headset,B07FTTPVGG,Exact,Low,True,False
+80953,plantronics wireless earbuds for running,B07V9ZMDX7,Substitute,Medium,True,False
+80953,plantronics wireless earbuds for running,B074VFG6M8,Exact,Low,True,False
+80954,plantronics wireless headset,B07JQ7XL6M,Exact,Medium,True,False
+84812,q35 bose headphones,B01HETFQA8,Substitute,Low,True,False
+84812,q35 bose headphones,B01G2EMAT6,Substitute,High,False,False
+87472,rf wireless headphones,B07N8H8RKC,Exact,Medium,True,False
+87472,rf wireless headphones,B07KY651ND,Substitute,Medium,True,False
+87472,rf wireless headphones,B07GDDL99H,Substitute,Medium,True,False
+87654,rig xbox one headset,B0916GB3JT,Exact,Low,False,True
+87654,rig xbox one headset,B08WR7XNB9,Exact,Low,True,True
+89159,running headphones,B07KR62YBD,Exact,Low,True,False
+89918,samsumg bluetooth headphones,B07TYQBGS3,Exact,Low,True,False
+89918,samsumg bluetooth headphones,B07NLLLXNX,Exact,Medium,True,False
+90009,samsung ear buds,B084T42XBT,Exact,Medium,True,False
+90009,samsung ear buds,B082QPHYZQ,Substitute,Medium,True,False
+90009,samsung ear buds,B07NLLLXNX,Exact,Medium,True,False
+90010,samsung ear pods,B07NLLLXNX,Exact,Medium,True,False
+90011,samsung earbuds,B082QPHYZQ,Substitute,Medium,True,False
+90011,samsung earbuds,B084T42XBT,Exact,Medium,True,False
+90011,samsung earbuds,B07RKLNS3K,Substitute,Low,True,False
+90011,samsung earbuds,B01LOQ3BW2,Substitute,Medium,True,False
+90011,samsung earbuds,B07NLLLXNX,Exact,Medium,True,False
+90013,samsung earbuds with microphone,B082QPHYZQ,Exact,Medium,True,False
+90013,samsung earbuds with microphone,B01LOQ3BW2,Substitute,Medium,True,False
+90190,samsung headphones,B082QPHYZQ,Exact,Medium,True,False
+90352,samsung wireless earbuds,B07NLLLXNX,Exact,Medium,True,False
+91235,scull candy headphone,B0756VVVF5,Exact,Low,True,False
+91583,seinhauser earbuds,B07J2WF2JW,Exact,Medium,True,False
+91583,seinhauser earbuds,B07HRHM8F3,Exact,Medium,True,False
+91583,seinhauser earbuds,B001EZYMF4,Exact,High,False,False
+91717,sennheiser headphones,B06X92G8HG,Exact,Medium,True,False
+91717,sennheiser headphones,B00004SY4H,Exact,High,False,False
+91717,sennheiser headphones,B01L1IIEKM,Exact,Medium,False,False
+94198,skull candywireless ear bud,B06XX123SH,Exact,Medium,True,False
+94203,skull headphones wireless,B013UQN7JG,Exact,Medium,True,False
+94288,sleep ear phones,B07QH17DGX,Exact,Low,True,False
+94288,sleep ear phones,B07MH5JF3N,Exact,Medium,False,False
+94289,sleep earphone,B07QXJ693T,Exact,High,False,False
+94289,sleep earphone,B07MH5JF3N,Exact,Medium,False,False
+94289,sleep earphone,B07QH17DGX,Exact,Low,True,False
+96094,sony bluetooth headphones,B07THLNKH3,Exact,High,True,False
+96095,sony bluetooth headset,B079GPFLT1,Exact,Medium,True,False
+96095,sony bluetooth headset,B074W5BKPJ,Exact,Medium,True,False
+96113,sony earbuds without microphone,B087NHB75D,Substitute,Medium,True,False
+96113,sony earbuds without microphone,B0845ML6WD,Exact,Medium,True,False
+96113,sony earbuds without microphone,B07W7QTBB7,Exact,Low,True,False
+96135,sony noise cancelling headphones,B087NHB75D,Exact,Medium,True,False
+96135,sony noise cancelling headphones,B081LFKKWR,Exact,Medium,True,False
+96135,sony noise cancelling headphones,B079GVBPQV,Exact,High,True,False
+96135,sony noise cancelling headphones,B079GPFLT1,Exact,Medium,True,False
+96135,sony noise cancelling headphones,B075X9M9R4,Exact,Medium,True,False
+96170,sony wireless headphones,B07TJZLZ9C,Exact,High,True,False
+96170,sony wireless headphones,B074W5BKPJ,Exact,Medium,True,False
+96301,sound cancelling headphones,B079GPFLT1,Exact,Medium,True,False
+96311,sound peats wireless headphones,B0836JGCBN,Exact,Low,True,False
+96993,sport headphones,B07YD2XPF3,Exact,Medium,True,False
+97024,sports headphones over ear,B073S582XZ,Exact,Medium,True,False
+97024,sports headphones over ear,B01AKSJUH0,Exact,Low,True,False
+99352,super sonico headphones,B00QHOCTG6,Substitute,Medium,False,False
+99352,super sonico headphones,B006T9ZKAQ,Substitute,Medium,False,False
+102766,thinkwrite headphones,B085DR47DP,Exact,Medium,False,False
+104196,top rated bluetooth sports water proof ear headphones,B07HBTYBMB,Substitute,Low,True,False
+104196,top rated bluetooth sports water proof ear headphones,B07KR62YBD,Exact,Low,True,False
+105023,travel noise cancelling headphones,B085DKHY5K,Exact,Low,True,False
+105456,trucker bluetooth headset,B096S1T3HP,Exact,Low,True,False
+105456,trucker bluetooth headset,B08PFL2MXB,Exact,Low,True,False
+105817,turtle beach headset,B07D3NPDL1,Exact,Low,False,False
+105913,tv headphones wireless,B07KY651ND,Exact,Medium,True,True
+105913,tv headphones wireless,B07GDDL99H,Exact,Medium,True,True
+106183,two-way radio headsets & microphones,B012J1CLVS,Exact,Low,True,False
+106229,type c earbuds,B082QPHYZQ,Exact,Medium,True,False
+106229,type c earbuds,B07ZP76C8K,Exact,Medium,False,False
+106229,type c earbuds,B07VPF218D,Exact,High,False,False
+106229,type c earbuds,B07SL5RDMH,Exact,High,False,False
+106229,type c earbuds,B07RP9WSQ4,Exact,Medium,False,False
+106229,type c earbuds,B07M7TJBMJ,Exact,Medium,False,False
+106810,unicorn headphones,B07GX7DVKF,Exact,Low,True,False
+107238,usb c headphones s10,B082QPHYZQ,Substitute,Medium,True,False
+107311,usb headphones without microphone,B07M7TJBMJ,Substitute,Medium,False,False
+109095,voip headsets,B07NQ6JQ3D,Substitute,Low,True,False
+110193,waterproof wireless earbuds,B089NP6N3S,Exact,Low,True,False
+111872,windows headphones,B07JYMFFVR,Exact,Medium,True,False
+112105,wired headphones,B07ZWNZKZD,Exact,Low,True,False
+112105,wired headphones,B07G74V1YP,Exact,Medium,False,False
+112105,wired headphones,B06X16Z7DZ,Exact,Medium,False,False
+112106,wired headphones flesh color microphone,B07F2QF1P4,Substitute,High,False,False
+112107,wired headphones for iphone xr,B01M0GB8CC,Exact,Medium,False,True
+112108,wired headphones without microphone,B07G74V1YP,Substitute,Medium,False,False
+112157,wireless earbuds,B07RF9WS27,Exact,Low,True,False
+112157,wireless earbuds,B07WRXD37V,Exact,Medium,True,False
+112160,wireless earbuds samsung galaxy buds,B07NLLLXNX,Exact,Medium,True,False
+112165,wireless earphones,B07KR62YBD,Exact,Low,True,False
+112174,wireless headphones,B082WKGD5D,Exact,High,True,False
+112179,wireless headphones with microphone atachable,B07KQF165L,Exact,Low,True,False
+112180,wireless headphones without mic,B07N3RPPB7,Exact,High,True,False
+112181,wireless headset,B07HBTYBMB,Exact,Low,True,False
+112181,wireless headset,B072JWYJMC,Exact,Medium,True,False
+112183,wireless headset for office binaural,B07YP2MV27,Substitute,High,True,False
+112183,wireless headset for office binaural,B006K0XY0W,Substitute,Low,True,False
+112183,wireless headset for office binaural,B003VKVXF2,Substitute,Low,True,False
+112184,wireless headset for office phone,B07HBTYBMB,Exact,Low,True,True
+112184,wireless headset for office phone,B006GOG148,Exact,Low,True,True
+112185,wireless headset not bluetooth,B08W49ZQR9,Substitute,Medium,True,False
+112185,wireless headset not bluetooth,B07MKBGH2V,Substitute,Medium,True,False
+112210,wireless microphone headset,B07HBTYBMB,Exact,Low,True,False
+112229,wireless pc gaming headset,B085R745HR,Exact,Medium,True,True
+113870,workout headphones,B07KR62YBD,Exact,Low,True,False
+114260,xbox headset with mic purple,B07TJXGJ8C,Exact,Medium,False,True
+114295,xbox one headset,B07D3NPDL1,Exact,Low,False,True
+115854,zoom headset pc,B01MYYW3UA,Exact,Low,True,True

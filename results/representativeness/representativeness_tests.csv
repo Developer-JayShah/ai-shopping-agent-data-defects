@@ -1,0 +1,5 @@
+measure,n_pool,n_reference,median_pool,median_reference,SMD,SMD_size,KS_D,KS_p
+"Price (USD, log)",194,15277,3.71,3.43,0.338,moderate,0.162,7.202004221869613e-05
+Average star rating,194,15277,4.2,4.1,0.461,moderate,0.252,2.9483047282227265e-11
+Number of ratings (log),194,15277,7.12,3.83,1.535,large,0.578,2.535633952128619e-61
+Agent-Readiness Score,194,15277,85.7,85.7,0.279,moderate,0.095,0.058452282137184675

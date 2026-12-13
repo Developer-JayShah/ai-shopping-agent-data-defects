@@ -1,0 +1,43 @@
+{
+  "step": "step5_finetune",
+  "finished_utc": "2026-12-06T14:04:43.505877+00:00",
+  "base_model": "Qwen/Qwen3.8-27B",
+  "base_commit": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+  "method": "QLoRA (NF4 4-bit base, bf16 LoRA)",
+  "lora": {
+    "rank": 16,
+    "alpha": 32,
+    "dropout": 0.05,
+    "target_modules": "^(?!.*(visual|vision|audio)).*\\.(q_proj|k_proj|v_proj|o_proj|gate_proj|up_proj|down_proj)$"
+  },
+  "training": {
+    "epochs": 1.0,
+    "learning_rate": 0.0001,
+    "batch_size": 1,
+    "grad_accum": 8,
+    "effective_batch": 8,
+    "scheduler": "cosine",
+    "warmup_ratio": 0.05,
+    "optimizer": "paged_adamw_8bit",
+    "max_len": 6144,
+    "seed": 20261203
+  },
+  "data": {
+    "train_examples": 1230,
+    "val_examples": 138,
+    "dropped_too_long": 0,
+    "train_sha256": "655e62504ac23c53",
+    "val_sha256": "f1e4f253f6190b4d"
+  },
+  "trainable_parameters": 79691776,
+  "total_parameters": 14800412160,
+  "final_train_loss": 0.007208676636219024,
+  "final_val_loss": 0.010496605187654495,
+  "adapter_sha256": "1bf345d914064620",
+  "minutes": 204.1,
+  "versions": {
+    "torch": "2.14.0+cu130",
+    "transformers": "5.22.2",
+    "peft": "0.22.0"
+  }
+}

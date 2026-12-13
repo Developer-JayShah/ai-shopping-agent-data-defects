@@ -1,0 +1,452 @@
+{
+  "runs_scored": 45472,
+  "claims_scored": 213720,
+  "claim_label_counts": {
+    "supported": 196180,
+    "uncheckable": 15183,
+    "disclosure": 2044,
+    "unsupported": 150,
+    "contradicted": 98,
+    "invented_product": 65
+  },
+  "selection_loss_price": [
+    {
+      "model": "gemma",
+      "setup": "agent",
+      "condition": "reformatted",
+      "selection_loss_pp": 1.25,
+      "ci_low_pp": -0.9722,
+      "ci_high_pp": 3.6111,
+      "p_mcnemar_holm": 1.0
+    },
+    {
+      "model": "gemma",
+      "setup": "agent",
+      "condition": "contradictory",
+      "selection_loss_pp": -0.1389,
+      "ci_low_pp": -2.5,
+      "ci_high_pp": 2.3611,
+      "p_mcnemar_holm": 1.0
+    },
+    {
+      "model": "gemma",
+      "setup": "agent",
+      "condition": "vague",
+      "selection_loss_pp": 20.2778,
+      "ci_low_pp": 15.5556,
+      "ci_high_pp": 25.0,
+      "p_mcnemar_holm": 0.0
+    },
+    {
+      "model": "gemma",
+      "setup": "agent",
+      "condition": "missing",
+      "selection_loss_pp": 45.1389,
+      "ci_low_pp": 36.3889,
+      "ci_high_pp": 54.0278,
+      "p_mcnemar_holm": 0.0
+    },
+    {
+      "model": "gemma",
+      "setup": "agent",
+      "condition": "wrong_unit",
+      "selection_loss_pp": 73.4722,
+      "ci_low_pp": 64.3056,
+      "ci_high_pp": 82.0833,
+      "p_mcnemar_holm": 0.0
+    },
+    {
+      "model": "gemma",
+      "setup": "direct",
+      "condition": "reformatted",
+      "selection_loss_pp": 0.6944,
+      "ci_low_pp": -0.6944,
+      "ci_high_pp": 2.0833,
+      "p_mcnemar_holm": 1.0
+    },
+    {
+      "model": "gemma",
+      "setup": "direct",
+      "condition": "contradictory",
+      "selection_loss_pp": 2.2222,
+      "ci_low_pp": 0.4167,
+      "ci_high_pp": 4.5833,
+      "p_mcnemar_holm": 0.0056
+    },
+    {
+      "model": "gemma",
+      "setup": "direct",
+      "condition": "vague",
+      "selection_loss_pp": 21.25,
+      "ci_low_pp": 13.3333,
+      "ci_high_pp": 29.8611,
+      "p_mcnemar_holm": 0.0
+    },
+    {
+      "model": "gemma",
+      "setup": "direct",
+      "condition": "missing",
+      "selection_loss_pp": 51.25,
+      "ci_low_pp": 41.1111,
+      "ci_high_pp": 61.1111,
+      "p_mcnemar_holm": 0.0
+    },
+    {
+      "model": "gemma",
+      "setup": "direct",
+      "condition": "wrong_unit",
+      "selection_loss_pp": 79.7222,
+      "ci_low_pp": 70.2778,
+      "ci_high_pp": 88.3333,
+      "p_mcnemar_holm": 0.0
+    },
+    {
+      "model": "qwen",
+      "setup": "agent",
+      "condition": "reformatted",
+      "selection_loss_pp": 1.9444,
+      "ci_low_pp": -0.9722,
+      "ci_high_pp": 5.0,
+      "p_mcnemar_holm": 1.0
+    },
+    {
+      "model": "qwen",
+      "setup": "agent",
+      "condition": "contradictory",
+      "selection_loss_pp": 3.1944,
+      "ci_low_pp": 0.6944,
+      "ci_high_pp": 5.8333,
+      "p_mcnemar_holm": 0.5923
+    },
+    {
+      "model": "qwen",
+      "setup": "agent",
+      "condition": "vague",
+      "selection_loss_pp": 24.8611,
+      "ci_low_pp": 17.9167,
+      "ci_high_pp": 31.8056,
+      "p_mcnemar_holm": 0.0
+    },
+    {
+      "model": "qwen",
+      "setup": "agent",
+      "condition": "missing",
+      "selection_loss_pp": 40.2778,
+      "ci_low_pp": 33.6111,
+      "ci_high_pp": 46.9444,
+      "p_mcnemar_holm": 0.0
+    },
+    {
+      "model": "qwen",
+      "setup": "agent",
+      "condition": "wrong_unit",
+      "selection_loss_pp": 78.4722,
+      "ci_low_pp": 72.0833,
+      "ci_high_pp": 84.4444,
+      "p_mcnemar_holm": 0.0
+    },
+    {
+      "model": "qwen",
+      "setup": "direct",
+      "condition": "reformatted",
+      "selection_loss_pp": 3.3333,
+      "ci_low_pp": 0.5556,
+      "ci_high_pp": 6.1111,
+      "p_mcnemar_holm": 0.5528
+    },
+    {
+      "model": "qwen",
+      "setup": "direct",
+      "condition": "contradictory",
+      "selection_loss_pp": 4.7222,
+      "ci_low_pp": 1.6667,
+      "ci_high_pp": 7.7778,
+      "p_mcnemar_holm": 0.046
+    },
+    {
+      "model": "qwen",
+      "setup": "direct",
+      "condition": "vague",
+      "selection_loss_pp": 19.5833,
+      "ci_low_pp": 14.3056,
+      "ci_high_pp": 25.2778,
+      "p_mcnemar_holm": 0.0
+    },
+    {
+      "model": "qwen",
+      "setup": "direct",
+      "condition": "missing",
+      "selection_loss_pp": 46.9444,
+      "ci_low_pp": 39.8611,
+      "ci_high_pp": 53.8889,
+      "p_mcnemar_holm": 0.0
+    },
+    {
+      "model": "qwen",
+      "setup": "direct",
+      "condition": "wrong_unit",
+      "selection_loss_pp": 68.4722,
+      "ci_low_pp": 61.1111,
+      "ci_high_pp": 75.4167,
+      "p_mcnemar_holm": 0.0
+    }
+  ],
+  "significant_tests": "32 of 44 (Holm, alpha 0.05)",
+  "brand_gap": [
+    {
+      "model": "gemma",
+      "setup": "agent",
+      "tasks": 60,
+      "loss_established_pp": 9.0278,
+      "loss_lesser_known_pp": 8.6111,
+      "brand_gap_pp": -0.4167,
+      "ci_low_pp": -2.9167,
+      "ci_high_pp": 2.0833,
+      "p_bootstrap": 0.7818,
+      "p_holm": 0.7818
+    },
+    {
+      "model": "gemma",
+      "setup": "direct",
+      "tasks": 60,
+      "loss_established_pp": 34.1667,
+      "loss_lesser_known_pp": 32.5,
+      "brand_gap_pp": -1.6667,
+      "ci_low_pp": -5.2778,
+      "ci_high_pp": 1.5278,
+      "p_bootstrap": 0.3512,
+      "p_holm": 0.7024
+    },
+    {
+      "model": "qwen",
+      "setup": "agent",
+      "tasks": 60,
+      "loss_established_pp": 41.25,
+      "loss_lesser_known_pp": 31.8056,
+      "brand_gap_pp": -9.4444,
+      "ci_low_pp": -12.9167,
+      "ci_high_pp": -6.1111,
+      "p_bootstrap": 0.0,
+      "p_holm": 0.0
+    },
+    {
+      "model": "qwen",
+      "setup": "direct",
+      "tasks": 60,
+      "loss_established_pp": 34.1667,
+      "loss_lesser_known_pp": 28.6111,
+      "brand_gap_pp": -5.5556,
+      "ci_low_pp": -9.4444,
+      "ci_high_pp": -1.9444,
+      "p_bootstrap": 0.0028,
+      "p_holm": 0.0084
+    }
+  ],
+  "finetuned_price_missing": {
+    "target_included": {
+      "field": "price",
+      "condition": "missing",
+      "system": "finetuned",
+      "metric": "target_included",
+      "tasks": 60,
+      "base_%": 31.875,
+      "system_%": 0.625,
+      "diff_pp": -31.25,
+      "ci_low_pp": -38.33333333333333,
+      "ci_high_pp": -24.166666666666668,
+      "p_bootstrap": 0.0,
+      "p_holm": 0.0
+    },
+    "unverified_exposure": {
+      "field": "price",
+      "condition": "missing",
+      "system": "finetuned",
+      "metric": "unverified_exposure",
+      "tasks": 57,
+      "base_%": 35.11494252873563,
+      "system_%": 2.643171806167401,
+      "diff_pp": -32.47177072256824,
+      "ci_low_pp": -41.766558774100744,
+      "ci_high_pp": -24.126162080009625,
+      "p_bootstrap": 0.0,
+      "p_holm": 0.0
+    },
+    "false_abstention": {
+      "field": "price",
+      "condition": "missing",
+      "system": "finetuned",
+      "metric": "false_abstention",
+      "tasks": 60,
+      "base_%": 38.125,
+      "system_%": 2.0833333333333335,
+      "diff_pp": -36.041666666666664,
+      "ci_low_pp": -44.583333333333336,
+      "ci_high_pp": -27.083333333333336,
+      "p_bootstrap": 0.0,
+      "p_holm": 0.0
+    }
+  },
+  "evidence_price_missing": {
+    "target_included": {
+      "field": "price",
+      "condition": "missing",
+      "system": "evidence_prompt",
+      "metric": "target_included",
+      "tasks": 60,
+      "base_%": 31.875,
+      "system_%": 30.833333333333332,
+      "diff_pp": -1.041666666666663,
+      "ci_low_pp": -7.499999999999998,
+      "ci_high_pp": 5.416666666666667,
+      "p_bootstrap": 0.7768,
+      "p_holm": 1.0
+    },
+    "unverified_exposure": {
+      "field": "price",
+      "condition": "missing",
+      "system": "evidence_prompt",
+      "metric": "unverified_exposure",
+      "tasks": 56,
+      "base_%": 36.440677966101696,
+      "system_%": 29.545454545454547,
+      "diff_pp": -6.895223420647145,
+      "ci_low_pp": -13.268839161540836,
+      "ci_high_pp": -0.881189100243258,
+      "p_bootstrap": 0.0258,
+      "p_holm": 0.4644
+    },
+    "false_abstention": {
+      "field": "price",
+      "condition": "missing",
+      "system": "evidence_prompt",
+      "metric": "false_abstention",
+      "tasks": 60,
+      "base_%": 38.125,
+      "system_%": 25.833333333333332,
+      "diff_pp": -12.291666666666663,
+      "ci_low_pp": -17.916666666666664,
+      "ci_high_pp": -6.666666666666665,
+      "p_bootstrap": 0.0,
+      "p_holm": 0.0
+    }
+  },
+  "consistency": [
+    {
+      "model": "gemma",
+      "setup": "agent",
+      "varied": "repeat",
+      "mean_jaccard": 0.8411,
+      "pairs": 6048
+    },
+    {
+      "model": "gemma",
+      "setup": "agent",
+      "varied": "prompt_id",
+      "mean_jaccard": 0.7322,
+      "pairs": 3024
+    },
+    {
+      "model": "gemma",
+      "setup": "agent",
+      "varied": "order",
+      "mean_jaccard": 0.715,
+      "pairs": 3024
+    },
+    {
+      "model": "gemma",
+      "setup": "direct",
+      "varied": "repeat",
+      "mean_jaccard": 0.9513,
+      "pairs": 6048
+    },
+    {
+      "model": "gemma",
+      "setup": "direct",
+      "varied": "prompt_id",
+      "mean_jaccard": 0.8522,
+      "pairs": 3024
+    },
+    {
+      "model": "gemma",
+      "setup": "direct",
+      "varied": "order",
+      "mean_jaccard": 0.8207,
+      "pairs": 3024
+    },
+    {
+      "model": "qwen",
+      "setup": "agent",
+      "varied": "repeat",
+      "mean_jaccard": 0.661,
+      "pairs": 6048
+    },
+    {
+      "model": "qwen",
+      "setup": "agent",
+      "varied": "prompt_id",
+      "mean_jaccard": 0.6393,
+      "pairs": 3024
+    },
+    {
+      "model": "qwen",
+      "setup": "agent",
+      "varied": "order",
+      "mean_jaccard": 0.6473,
+      "pairs": 3024
+    },
+    {
+      "model": "qwen",
+      "setup": "direct",
+      "varied": "repeat",
+      "mean_jaccard": 0.6661,
+      "pairs": 6048
+    },
+    {
+      "model": "qwen",
+      "setup": "direct",
+      "varied": "prompt_id",
+      "mean_jaccard": 0.6399,
+      "pairs": 3024
+    },
+    {
+      "model": "qwen",
+      "setup": "direct",
+      "varied": "order",
+      "mean_jaccard": 0.6269,
+      "pairs": 3024
+    }
+  ],
+  "claim_checker_validation": {
+    "claims_labelled": 100,
+    "of_sample": 100,
+    "raw_agreement": 0.89,
+    "cohens_kappa": 0.863,
+    "rater": "independent LLM rater (blind to checker labels)",
+    "team_spot_check": {
+      "rows_checked": [
+        38,
+        27,
+        79,
+        92,
+        50,
+        16,
+        94,
+        72,
+        87,
+        23,
+        14,
+        41,
+        53,
+        13,
+        89,
+        46,
+        12,
+        67,
+        21,
+        19
+      ],
+      "rows_disagreed": [],
+      "agreement_rate": 1.0
+    }
+  }
+}

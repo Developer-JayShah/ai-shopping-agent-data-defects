@@ -1,0 +1,34 @@
+{
+  "step": "step6_scoring",
+  "finished_utc": "2026-12-06T23:31:43.797532+00:00",
+  "catalog_sha256": "cc6b82dd7e2efd92",
+  "tasks_sha256": "960f7fadeb9f8d34",
+  "run_files": {
+    "qwen": {
+      "sha256": "d2059fe123a717f8",
+      "runs_scored": 20304,
+      "planned": 20304
+    },
+    "gemma": {
+      "sha256": "f780d77701163646",
+      "runs_scored": 20304,
+      "planned": 20304
+    },
+    "finetuned": {
+      "sha256": "97b05504f523f56f",
+      "runs_scored": 4864,
+      "planned": 6048
+    }
+  },
+  "runs_scored": 45472,
+  "claims_scored": 213720,
+  "views_matching_saved_fingerprint": 1.0,
+  "claim_labels": {
+    "supported": 196180,
+    "uncheckable": 15183,
+    "disclosure": 2044,
+    "unsupported": 150,
+    "contradicted": 98,
+    "invented_product": 65
+  }
+}

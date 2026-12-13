@@ -1,0 +1,275 @@
+{
+ "esci": {
+  "us_searches": 97345,
+  "us_pairs": 1818825,
+  "subset_searches": 680,
+  "subset_pairs": 12768,
+  "subset_products": 6465,
+  "subset_brands": 2385,
+  "label_share_subset": {
+   "Exact": 71.0,
+   "Substitute": 21.0,
+   "Complement": 3.7,
+   "Irrelevant": 4.2
+  },
+  "label_share_us": {
+   "Exact": 68.6,
+   "Substitute": 20.3,
+   "Complement": 2.2,
+   "Irrelevant": 8.9
+  },
+  "median_products_per_search": 16.0,
+  "missing_pct": {
+   "Description": 46.6,
+   "Color": 20.5,
+   "Bullet points": 16.5,
+   "Brand": 0.7,
+   "Title": 0.0
+  },
+  "complete_all_fields_pct": 45.8,
+  "words_median": {
+   "Title": 23.0,
+   "Bullet points": 148.0,
+   "Description": 129.0
+  },
+  "description_has_html_pct": 68.1,
+  "fact_stated_pct": {
+   "Bluetooth / wireless": 48.8,
+   "Hours (battery / charging)": 32.3,
+   "Noise cancelling": 30.6,
+   "iPhone / Android compatibility": 27.3,
+   "Bluetooth version": 15.5,
+   "Water resistance (IPX)": 10.2
+  },
+  "hours_formats": {
+   "\u201c40 hours\u201d": 1539,
+   "\u201c40H\u201d": 350,
+   "\u201c40-hour\u201d": 201,
+   "\u201c40hrs\u201d": 162,
+   "\u201c40 hrs\u201d": 105,
+   "\u201c40hours\u201d": 38,
+   "\u201c40 H\u201d": 14,
+   "\u201c40-hrs\u201d": 12
+  },
+  "hours_format_count": 8
+ },
+ "mcauley": {
+  "electronics_products_read": 1610012,
+  "headphones_kept": 65558,
+  "fact_stated_pct": {
+   "Bluetooth / wireless": 48.9,
+   "Hours (battery / charging)": 24.4,
+   "Noise cancelling": 34.5,
+   "iPhone / Android compatibility": 28.2,
+   "Bluetooth version": 13.8,
+   "Water resistance (IPX)": 9.2
+  },
+  "missing_pct": {
+   "Price": 76.7,
+   "Description": 43.7,
+   "Features": 27.3,
+   "Specs table": 0.9,
+   "Store / brand": 0.4,
+   "Title": 0.0,
+   "Rating": 0.0
+  },
+  "price": {
+   "n_with_price": 15277,
+   "median": 29.99,
+   "q1": 16.98,
+   "q3": 65.89,
+   "under_50_pct": 69.5,
+   "under_100_pct": 84.8,
+   "under_250_pct": 95.3
+  },
+  "rating": {
+   "median_rating": 3.9,
+   "median_n_ratings": 17.0,
+   "pct_under_10_ratings": 39.3
+  },
+  "top_detail_keys_pct": {
+   "Date First Available": 94.4,
+   "Manufacturer": 91.5,
+   "Item Weight": 86.4,
+   "Brand": 78.9,
+   "Connectivity Technology": 66.3,
+   "Form Factor": 65.6,
+   "Item model number": 64.8,
+   "Color": 63.9,
+   "Is Discontinued By Manufacturer": 51.5,
+   "Product Dimensions": 49.9,
+   "Best Sellers Rank": 40.1,
+   "Special Feature": 39.4
+  },
+  "battery_spec_pct": 0.9
+ },
+ "join": {
+  "esci_headphone_products": 6465,
+  "found_in_mcauley": 744,
+  "found_pct": 11.5,
+  "found_with_price": 290,
+  "joined_rows": 12768,
+  "joined_rows_with_price": 636
+ },
+ "intent": {
+  "n_searches": 680,
+  "n_product_searches": 478,
+  "accessory_search_pct": 29.7,
+  "intent_pct": {
+   "Wireless / Bluetooth": 31.0,
+   "Brand": 25.7,
+   "Device compatibility": 18.0,
+   "Other feature (mic, waterproof, bass\u2026)": 17.6,
+   "Use case / activity": 13.2,
+   "Noise cancelling": 4.4,
+   "Form factor": 3.6,
+   "Budget / price": 1.0
+  },
+  "requirements_per_search_pct": {
+   "0": 17.6,
+   "1": 54.0,
+   "2": 25.1,
+   "3+": 3.3
+  }
+ },
+ "demand_supply": {
+  "Demand: searches (%)": {
+   "Wireless / Bluetooth": 31.0,
+   "Brand": 25.7,
+   "Device compatibility": 18.0,
+   "Other feature (mic, waterproof, bass\u2026)": 17.6,
+   "Use case / activity": 13.2,
+   "Noise cancelling": 4.4,
+   "Form factor": 3.6,
+   "Budget / price": 1.0
+  },
+  "Fact type": {
+   "Wireless / Bluetooth": "Universal",
+   "Brand": "Universal",
+   "Device compatibility": "Universal",
+   "Other feature (mic, waterproof, bass\u2026)": "Optional",
+   "Use case / activity": "Optional",
+   "Noise cancelling": "Optional",
+   "Form factor": "Universal",
+   "Budget / price": "Universal"
+  },
+  "Supply: McAuley listings (%)": {
+   "Wireless / Bluetooth": 89.5,
+   "Brand": 99.6,
+   "Device compatibility": 51.9,
+   "Other feature (mic, waterproof, bass\u2026)": 85.6,
+   "Use case / activity": 60.8,
+   "Noise cancelling": 26.7,
+   "Form factor": 72.1,
+   "Budget / price": 23.3
+  },
+  "Supply: ESCI listings (%)": {
+   "Wireless / Bluetooth": 78.4,
+   "Brand": 99.3,
+   "Device compatibility": 53.7,
+   "Other feature (mic, waterproof, bass\u2026)": 69.3,
+   "Use case / activity": 67.6,
+   "Noise cancelling": 25.5,
+   "Form factor": 38.5,
+   "Budget / price": NaN
+  },
+  "Information gap": {
+   "Wireless / Bluetooth": false,
+   "Brand": false,
+   "Device compatibility": true,
+   "Other feature (mic, waterproof, bass\u2026)": false,
+   "Use case / activity": false,
+   "Noise cancelling": false,
+   "Form factor": false,
+   "Budget / price": true
+  }
+ },
+ "defects": {
+  "table_pct": {
+   "Clear (one figure)": {
+    "Price": 23.3,
+    "Device compatibility": 51.9,
+    "Battery life (wireless only)": 17.9
+   },
+   "Ambiguous (several figures)": {
+    "Price": 0.0,
+    "Device compatibility": 0.0,
+    "Battery life (wireless only)": 25.4
+   },
+   "Vague (no number)": {
+    "Price": 0.0,
+    "Device compatibility": 0.0,
+    "Battery life (wireless only)": 3.8
+   },
+   "Missing": {
+    "Price": 76.7,
+    "Device compatibility": 48.1,
+    "Battery life (wireless only)": 52.9
+   }
+  },
+  "wireless_listings": 32039,
+  "battery_nonstandard_format_pct": 36.2
+ },
+ "ars": {
+  "mean": 64.6,
+  "median": 71.4,
+  "component_pass_pct": {
+   "Price stated": 23.3,
+   "Connectivity stated": 89.5,
+   "Compatibility stated": 51.9,
+   "Form factor stated": 72.1,
+   "Brand stated": 99.6,
+   "Battery life clear": 59.9,
+   "Description present": 56.3
+  },
+  "facts_readable_pct": {
+   "1": 0.2,
+   "2": 7.1,
+   "3": 12.6,
+   "4": 24.9,
+   "5": 33.8,
+   "6": 18.3,
+   "7": 3.1
+  },
+  "spearman_equal_vs_demand": 0.971,
+  "ars_by_popularity": {
+   "0\u20139": 59.9,
+   "10\u201399": 66.5,
+   "100\u2013999": 69.1,
+   "1,000+": 72.6
+  },
+  "spearman_ratings_vs_ars": 0.227
+ },
+ "relevance": {
+  "pairs_used": 5723,
+  "mean_ars_by_label": {
+   "Exact": 70.7,
+   "Substitute": 70.2,
+   "Complement": 61.8,
+   "Irrelevant": 76.6
+  },
+  "n_by_label": {
+   "Exact": 4225,
+   "Substitute": 1327,
+   "Complement": 17,
+   "Irrelevant": 154
+  },
+  "searches_with_both": 63,
+  "median_diff_exact_minus_irrelevant": -5.6,
+  "mean_diff_exact_minus_irrelevant": -2.1,
+  "pct_searches_exact_higher": 36.5,
+  "pct_searches_equal": 1.6,
+  "wilcoxon_p": 0.15567509629644133,
+  "effect_size_rank_biserial": -0.207
+ },
+ "catalog": {
+  "pool_before_filter": 283,
+  "pool_size": 194,
+  "pool_by_group": {
+   "Medium (6 of 7)": 82,
+   "Low (\u22645 of 7 facts)": 77,
+   "High (7 of 7)": 35
+  },
+  "selected": 15
+ }
+}
